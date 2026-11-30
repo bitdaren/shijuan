@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>搜索 · 拾卷</title>
+<meta name="description" content="拾卷站内搜索：按书名、作者、简介、标签与网盘格式检索电子书资源。">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23a63f33'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23fff' font-family='serif'%3E拾%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="拾卷首页">
+      <span class="brand-seal" aria-hidden="true">拾<br>卷</span>
+      <span class="brand-text">
+        <strong>拾卷</strong>
+        <small>SHIJUAN · 资源索引</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="tags.html">分类标签</a>
+      <a href="index.html#about">关于本站</a>
+    </nav>
+
+    <div class="header-search">
+      <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+      <input id="search" type="search" placeholder="搜索书名、作者、标签…" autocomplete="off" aria-label="搜索书籍">
+      <kbd>/</kbd>
+    </div>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="themeBtn" title="切换深浅色" aria-label="切换深浅色"></button>
+    </div>
+  </div>
+</header>
+
+<main class="search-main">
+  <nav class="crumbs" aria-label="面包屑导航">
+    <a href="index.html">首页</a><span>/</span>
+    <span id="crumbText">搜索</span>
+  </nav>
+
+  <!-- 没带关键词：最近搜索 + 热门标签 -->
+  <section class="search-start" id="startPanel" hidden>
+    <p class="eyebrow"><span class="rule"></span> FIND A BOOK</p>
+    <h1>找一本书</h1>
+    <p class="search-lead">在上方搜索框输入书名、作者或标签，按回车就能看到结果。也可以从下面这些入口逛起。</p>
+
+    <div class="search-panel">
+      <div class="search-panel-head">
+        <h2>最近搜索</h2>
+        <button type="button" id="clearHistory" class="text-btn">清空记录</button>
+      </div>
+      <div id="historyList" class="chip-row"></div>
+    </div>
+
+    <div class="search-panel">
+      <div class="search-panel-head"><h2>从热门标签逛起</h2></div>
+      <div id="hotTags" class="chip-row"></div>
+    </div>
+  </section>
+
+  <!-- 带关键词：结果列表 -->
+  <section class="search-results" id="resultPanel" hidden>
+    <div class="search-head">
+      <div class="search-head-copy">
+        <p class="eyebrow"><span class="rule"></span> SEARCH RESULTS</p>
+        <h1>搜索结果</h1>
+        <p class="search-summary">与 <b>「<span id="qText"></span>」</b> 相关 · 共 <b id="hitCount">0</b> 册</p>
+        <p class="search-scope">检索范围：书名 · 作者 · 简介 · 标签 · 网盘与格式；多个词用空格隔开，需同时匹配。</p>
+      </div>
+      <div class="search-tools">
+        <div class="sort-switch" role="group" aria-label="排序方式">
+          <button type="button" class="active" data-sort="relevance">相关度</button>
+          <button type="button" data-sort="newest">最新入库</button>
+        </div>
+        <div class="view-switch" role="group" aria-label="切换视图">
+          <button class="active" data-view="grid" title="网格视图" aria-label="网格视图">
+            <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+          </button>
+          <button data-view="list" title="列表视图" aria-label="列表视图">
+            <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="book-grid" id="bookGrid"></div>
+
+    <div class="search-empty" id="emptyState" hidden>
+      <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+      <h2>没有找到与「<span id="emptyQ"></span>」相关的书</h2>
+      <p>换个更短的词、检查有没有错别字，或者从这些热门标签逛起。</p>
+      <div id="emptyTags" class="chip-row"></div>
+      <a class="btn btn-ghost" href="index.html#catalog">返回最新入库</a>
+    </div>
+
+    <nav class="pager" id="pager" aria-label="搜索结果分页" hidden></nav>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-seal small" aria-hidden="true">拾<br>卷</span>
+      <div><strong>拾卷</strong><p>把好书，放进你的书架。</p></div>
+    </div>
+    <div class="footer-links">
+      <a href="index.html#catalog">最新入库</a>
+      <a href="tags.html">分类标签</a>
+      <a href="index.html#about">资源说明</a>
+    </div>
+    <p class="footer-fine">资源链接由第三方网盘提供 · 本站仅提供索引，不存储、不分发文件 · 2026</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/books.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/pinyin.js"></script>
+<script src="assets/taglib.js"></script>
+<script src="assets/searchcore.js"></script>
+<script src="assets/search.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>分类标签 · 拾卷</title>
+<meta name="description" content="拾卷分类标签：按拼音首字母分区浏览全部书籍标签，每个标签后标注对应的书籍数量。">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23a63f33'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23fff' font-family='serif'%3E拾%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="拾卷首页">
+      <span class="brand-seal" aria-hidden="true">拾<br>卷</span>
+      <span class="brand-text">
+        <strong>拾卷</strong>
+        <small>SHIJUAN · 资源索引</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="tags.html" class="active">分类标签</a>
+      <a href="index.html#about">关于本站</a>
+    </nav>
+
+    <div class="header-search">
+      <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+      <input id="search" type="search" placeholder="搜索书名、作者、标签…" autocomplete="off" aria-label="搜索书籍">
+      <kbd>/</kbd>
+    </div>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="themeBtn" title="切换深浅色" aria-label="切换深浅色"></button>
+    </div>
+  </div>
+</header>
+
+<main class="tags-main">
+  <nav class="crumbs" aria-label="面包屑导航">
+    <a href="index.html">首页</a><span>/</span>
+    <span>分类标签</span>
+  </nav>
+
+  <div class="section-head tags-head">
+    <div>
+      <p class="eyebrow"><span class="rule"></span> TAGS A–Z</p>
+      <h2>分类标签</h2>
+    </div>
+    <p class="tags-summary">共 <b id="statTags">0</b> 个标签 · 按拼音首字母分区</p>
+  </div>
+
+  <nav class="letter-bar" id="letterBar" aria-label="按首字母跳转"></nav>
+
+  <div id="tagIndex"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-seal small" aria-hidden="true">拾<br>卷</span>
+      <div><strong>拾卷</strong><p>把好书，放进你的书架。</p></div>
+    </div>
+    <div class="footer-links">
+      <a href="index.html#catalog">最新入库</a>
+      <a href="tags.html">分类标签</a>
+      <a href="index.html#about">资源说明</a>
+    </div>
+    <p class="footer-fine">资源链接由第三方网盘提供 · 本站仅提供索引，不存储、不分发文件 · 2026</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/books.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/pinyin.js"></script>
+<script src="assets/taglib.js"></script>
+<script src="assets/searchcore.js"></script>
+<script src="assets/tags.js"></script>
+</body>
+</html>
