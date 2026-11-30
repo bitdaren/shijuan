@@ -326,6 +326,13 @@ button { cursor: pointer; }
 .steps-card li span { display: block; font-size: 12px; color: var(--ink-3); margin-top: 2px; }
 .steps-foot { margin: 20px 0 0; padding-top: 16px; border-top: 1px dashed var(--line-2); font-size: 12px; color: var(--accent); }
 
+/* 首页关于区：去掉右侧发布步骤卡与提示条后，文字改为居中单栏 */
+body.page-home .about { padding: 62px 28px 70px; }
+body.page-home .about-grid { max-width: 720px; grid-template-columns: 1fr; text-align: center; }
+body.page-home .about-copy .eyebrow { justify-content: center; }
+body.page-home .about-copy h2 { margin-bottom: 18px; }
+body.page-home .about-copy p { max-width: 620px; margin: 0 auto; }
+
 /* ── 页脚 ── */
 .site-footer { background: var(--bg); }
 .footer-inner {
@@ -338,6 +345,9 @@ button { cursor: pointer; }
 .footer-links { display: flex; gap: 22px; margin-left: auto; font-size: 12.5px; color: var(--ink-2); }
 .footer-links a:hover { color: var(--accent); }
 .footer-fine { width: 100%; margin: 14px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 11px; color: var(--ink-3); letter-spacing: .04em; }
+/* 首页去掉页脚右侧链接后，品牌与版权行居中，保持视觉平衡 */
+body.page-home .footer-inner { justify-content: center; }
+body.page-home .footer-fine { text-align: center; }
 
 .empty-state[hidden] { display: none; }
 
@@ -513,6 +523,7 @@ button { cursor: pointer; }
   .list-view .book-intro { grid-column: 2; font-size: 12px; }
   .about { padding: 48px 18px 54px; }
   .about-grid { grid-template-columns: 1fr; gap: 34px; }
+  body.page-home .about { padding: 44px 18px 50px; }
   .detail-main { padding: 22px 18px 60px; }
   .detail-card { grid-template-columns: 170px minmax(0, 1fr); gap: 24px; padding: 24px; }
   .m-title { font-size: 24px; }
