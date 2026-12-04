@@ -11,8 +11,11 @@ window.SHIJUAN = (function () {
   };
 
   /* 作者国家前缀：填了就返回「【美国】」，留空返回空串。
+     2026-12-03 规则：作者为空时国家也不显示，避免只剩「【中国】」这种孤零零的前缀。
      首页书卡/详情页/标签页/搜索页/SVG 封面共用这一套规则。 */
   function countryPrefix(b) {
+    var author = String(b.author == null ? "" : b.author).trim();
+    if (!author) return "";
     var country = String(b.country == null ? "" : b.country).trim();
     return country ? "【" + country + "】" : "";
   }
