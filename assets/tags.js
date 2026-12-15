@@ -16,6 +16,21 @@
 
     $("#statTags").textContent = idx.all.length;
 
+    /* 置顶的「暂未分类」：比普通标签大一号、用不同颜色；即使 0 本也常驻 */
+    var uncat = null;
+    for (var i = 0; i < idx.all.length; i++) {
+      if (idx.all[i].special === "uncategorized") { uncat = idx.all[i]; break; }
+    }
+    $("#uncatPinned").innerHTML = uncat
+      ? '<section class="pinned-uncat">' +
+        '<a class="pinned-uncat-chip" href="' + T.tagURL(uncat.name) + '">' +
+        '<span class="pin-dot" aria-hidden="true"></span>' +
+        '<span class="pin-name">' + esc(uncat.name) + '</span>' +
+        '<b class="pin-count">(' + uncat.count + ')</b></a>' +
+        '<span class="pin-hint">还没分好类的书，点进去逐本补标签</span>' +
+        '</section>'
+      : "";
+
     $("#letterBar").innerHTML = T.LETTERS.map(function (L) {
       return used[L]
         ? '<a class="letter-on" href="#letter-' + L + '" aria-label="跳到 ' + L + ' 区">' + L + '</a>'

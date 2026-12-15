@@ -67,6 +67,34 @@ window.SHIJUAN_TAGS = (function () {
           return entry(name, "", P ? P.letterOf(name) : "#", byName[name].ids, []);
         });
 
+    /* ── 置顶「暂未分类」：网站运行时合成的虚拟标签，不写进任何书里 ──
+       判定只有一条：这本书的标签全是空的。以后给它补上任意一个真实标签，
+       它就自动从这里移走，不需要手动摘标签。letter 用一个不在 A–Z 里的
+       特殊符号，所以它不进下面的字母分区，只由总览页置顶单独显示。 */
+    var uncatIds = BOOKS.filter(function (b) {
+      var arr = Array.isArray(b.tags) ? b.tags : [];
+      for (var i = 0; i < arr.length; i++) {
+        if (String(arr[i] == null ? "" : arr[i]).trim()) return false;
+      }
+      return true;
+    }).map(function (b) { return b.id; });
+
+    var uncat = null;
+    for (var u = 0; u < all.length; u++) {
+      if (all[u].name === "暂未分类") { uncat = all[u]; break; }
+    }
+    if (uncat) {
+      /* 极端情况：名单里真有人建了同名标签，就借它来置顶，计数按零标签书重算 */
+      uncat.letter = "★";
+      uncat.count = uncatIds.length;
+      uncat.ids = uncatIds;
+      uncat.special = "uncategorized";
+    } else {
+      uncat = entry("暂未分类", "zanweifenlei", "★", uncatIds, []);
+      uncat.special = "uncategorized";
+      all.push(uncat);
+    }
+
     var bySlug = Object.create(null);
     all.forEach(function (t) {
       bySlug[t.slug] = t;

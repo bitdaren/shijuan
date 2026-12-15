@@ -117,6 +117,11 @@
       var slug = window.SHIJUAN_TAGS ? window.SHIJUAN_TAGS.slugFor(t) : t;
       return '<a href="tag.html?t=' + encodeURIComponent(slug) + '">' + esc(t) + '</a>';
     }).join("");
+    /* 没挂任何标签的书，在网站里归到置顶的「暂未分类」，详情页也给个入口 */
+    if (!tagLinks && window.SHIJUAN_TAGS) {
+      tagLinks = '<a class="uncat-link" href="tag.html?t=' +
+        encodeURIComponent(window.SHIJUAN_TAGS.slugFor("暂未分类")) + '">暂未分类</a>';
+    }
     var tagRow = tagLinks
       ? '<div class="m-tags"><span class="m-tags-label">标签</span>' + tagLinks + '</div>'
       : "";
