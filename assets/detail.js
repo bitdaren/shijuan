@@ -37,7 +37,7 @@
     { name: "阿里云盘", short: "阿", color: "#2f8d86" },
     { name: "迅雷网盘", short: "迅", color: "#4a72b8" },
     { name: "123网盘", short: "123", color: "#7b5cc4" },
-    { name: "光鸭云盘", short: "光", color: "#b07a3c" },
+    { name: "光鸭网盘", short: "光", color: "#b07a3c" },
     { name: "移动云盘", short: "移", color: "#4a8d63" }
   ];
   var FORMATS = ["PDF", "TXT", "EPUB", "MOBI", "DOCX", "AZW3", "压缩包", "CHM"];
