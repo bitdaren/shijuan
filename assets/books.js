@@ -1,4 +1,4 @@
-/* 拾卷 · 书目数据 —— 由「拾卷本地管理工具」生成于 2026-12-16 14:15:47 */
+/* 拾卷 · 书目数据 —— 由「拾卷本地管理工具」生成于 2026-12-17 09:46:46 */
 /* 覆盖到网站 assets/books.js 即可生效；不要手工改这个文件，改完表格重新导出。 */
 /* 标签名已由工具从标签名单展开；删除/改名标签请回到工具里操作。 */
 /* 标签名单也写在本文件里：网站只按名单显示标签，不再自己从书目里凑标签。 */
@@ -15119,6 +15119,8550 @@ window.SHIJUAN_BOOKS = [
         "pan": "夸克网盘",
         "format": "PDF",
         "url": "https://pan.quark.cn/s/3911db56378a",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b526d73f8",
+    "title": "《财务自由之路：从投资入门到精通技巧》（套装共8册）",
+    "country": "中国",
+    "author": "",
+    "intro": "本书涵盖投资入门至精通技巧，旨在帮助读者实现财务自由。套装共8册，内容丰富，从基础理论到实战策略，全面解析投资之道。适合对投资感兴趣的读者，助你掌握投资技巧，迈向财务自由之路。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/GtNdqGyVzPJZ",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833358431739971_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833358352007263_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833358310113356_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1r3wpsHYhtoHUQbxF85uT0A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1cET9DrkAbI2Fr8qrXe6FzA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1al-1kjA9S9m3UlUC3c8Hbg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/a60fa4caa978",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/ca36dbcb01dd",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/e04780dbeb09",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b70a1c55f",
+    "title": "《充闾文集：古文今赏》（共2册）",
+    "country": "中国",
+    "author": "王充闾",
+    "intro": "王充闾的《充闾文集：古文今赏》共两册，以古文为载体，深入浅出地解读传统文化，展现作者深厚的文学功底和独特的审美视角。书中精选了众多经典古文，结合现代语境进行解读，使读者在欣赏古文魅力的同时，也能领略到作者对传统文化的深刻理解和独到见解。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/mSL4nQkK9iY9",
+    "added": "2026-12-17",
+    "c1": "#7a5a2e",
+    "c2": "#efe2c4",
+    "style": 2,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833358389817383_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833358293336110_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833358318514273_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1ZqLOJa9NZtrFi69oQFsmgQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1ovjLZ7sQK4xL__eVN7G2Uw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1r8hctLW9us4lqkNodjq2Tw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/390a9cd7798d",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/cc8b6cefc883",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/15a76cba315d",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bb443d7f3",
+    "title": "《崇祯大传奇》（全三册）",
+    "country": "中国",
+    "author": "晏青",
+    "intro": "崇祯大传奇，晏青所著，以传奇皇帝崇祯的一生为主线，深入剖析其掌权、用权、失权的政治生涯，展现大明帝国末年的风云变幻。书中描绘了崇祯皇帝十八岁登基，面对内忧外患，力图振兴国家的艰辛历程，以及他执政期间的政治得失，为读者呈现一个立体而真实的崇祯形象。本书适合历史爱好者、政商人士及创业人士阅读。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/DmkHeoNpPxPG",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833358347878413_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833358364631115_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833358356258900_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1MlYwsx2pDcscY5x9G9R_gw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1dMlD517QxSQbQEn0XtgfKg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1h6Kq-FMoh_4806ScOBEwkA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/ae8fdeece3d5",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/9311b7da3d2f",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/785c445627f5",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bf92e9fa4",
+    "title": "《川菜：尝到了川菜，也就尝到了生活》",
+    "country": "英国",
+    "author": "扶霞·邓洛普",
+    "intro": "英国作家扶霞·邓洛普以独特视角深入川菜文化，结合个人在成都的生活经历，将川菜的魅力生动呈现。书中不仅收录了丰富的川菜菜谱，更融入了作者对川菜文化的热爱与理解，让读者在品尝美食的同时，也能感受到生活的味道。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/rKbKrxMT6uzu",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833356045205544_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833356053573668_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1w-v1B9L-OwbGPAO0sgC3Iw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1Q03EDn51A_STf3HisXb_-g?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/fec5eeffe97f",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/4da00001dab1",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b199eb810",
+    "title": "《创新的起源：一部科学技术进步史》",
+    "country": "英国",
+    "author": "马特·里德利",
+    "intro": "本书旨在探索创新的起源，阐述科学技术进步的发展历程及其对社会和经济的影响，从远古时代到现代社会，作者马特·里德利以独特的视角揭示了科技进步背后的动力和机制。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/uP7N1DqFdABd",
+    "added": "2026-12-17",
+    "c1": "#8a4a2f",
+    "c2": "#f2e0c8",
+    "style": 1,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833353717342279_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833353788604431_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1slO0eg9yRu3bmRVB13zCmQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1hfvmZlwsNuMPlRSTgiiIaQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/8c446600a192",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/67c32b651300",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b1680f91c",
+    "title": "《创新的资本逻辑》",
+    "country": "中国",
+    "author": "田轩",
+    "intro": "田轩教授的《创新的资本逻辑》深入探讨了金融与企业创新领域的紧密联系，从微观企业、中观市场、宏观制度层面构建了全新的框架体系，分析风险投资、敌意收购者等因素对创新的影响，为科技创新提供金融激励和逻辑框架。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/uCaibmhjh9zq",
+    "added": "2026-12-17",
+    "c1": "#8a4a2f",
+    "c2": "#f2e0c8",
+    "style": 1,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833353667031113_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833353725734950_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1ZVwEcUG8QOaAUJBzk7UmvQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1CFUR_Lah8Sk-bIwvizRTyA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/4c7bbb86f157",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/5d9b5a46a4a6",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b394ae60f",
+    "title": "《创新与企业家精神》",
+    "country": "美国",
+    "author": "彼得·德鲁克",
+    "intro": "《创新与企业家精神》是彼得·德鲁克的经典之作，深入探讨了企业家如何将创新引入市场，赢得市场。书中首次将实践创新与企业家精神视为管理学的核心，阐述了创新机遇的七个来源，定义了企业家精神，并提供了抓住创新机遇的方法。德鲁克的见解对未来的管理和社会发展产生了深远的影响。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/NfQuj9I2yN8E",
+    "added": "2026-12-17",
+    "c1": "#7a5a2e",
+    "c2": "#efe2c4",
+    "style": 2,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833353675419721_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833353717346392_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1rU5aTllCHDv0cFMJAHsMzQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1u6Cdb8eizTbR_sZeY0FIiw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/69739a066d71",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/224ef8bd6362",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "be233ac48",
+    "title": "《创新者的课堂》",
+    "country": "美国",
+    "author": "多人",
+    "intro": "《创新者的课堂》由美国创新大师克莱顿·克里斯坦森等著，深入探讨当代教育问题与困境，提出颠覆性创新理念，为教育指出光明大道。书中阐述以学生为中心的教学方式，实现因材施教，分析课堂创新方法和新市场，介绍颠覆的发展变化模式，强调未来课堂应关注学生个性化学习需求，激发学习动机，满足学生对成就与归属的需要。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/NEiSxVYjVBov",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833353713164310_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1XM1JhI0bpj11mesF0h8Igw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/86504f6727cf",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b88d6295c",
+    "title": "《创新自信力》",
+    "country": "美国",
+    "author": "汤姆·凯利&戴维·凯利",
+    "intro": "这本书讲述了如何释放、培养和提升创造力，强调创造力与生俱来，人人皆有。作者汤姆·凯利和戴维·凯利，两位创新前沿的领军人物，通过实例打破创新思维是天赋的成见，引导读者培养自己的创意自信。书中阐述了创新是一种思维倾向、一种思维方式，也是一种另辟蹊径寻找解决方案的积极策略，鼓励读者成为更具创意的各行各业人士。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/TcDVp1RwVRMw",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833353662828609_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833353679609885_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1x4yHoquDgF_uffXR7vTUwA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1Q6pF1W2oF_x7xvVNVIue1w?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/d4380911af97",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/f8da507a48ce",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bd50201fc",
+    "title": "《创业家黑马书系套装》（共6册）",
+    "country": "中国",
+    "author": "",
+    "intro": "这套书系聚焦创业领域，涵盖思维、实战、心理等多方面内容，旨在帮助创业者提升自我，把握机遇。包括《创业小败局》、《O2O死生启示录》、《创始人：先搞定自己再谈创业》、《自适力：创业者持续进化的六项法则》、《人生无畏：创业三十六记》等，由多位知名作者撰写，适合广大创业者和对创业感兴趣的人士阅读。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/mQwUBuoWoLFF",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833351481786376_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833351523745860_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833351519543331_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1PjuVt7BXaoOAeA9pCKEL5A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1bHCgZgyjAhfcEig0yonU-A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1Rru8P-Cfu6CR8XLrZjQi-w?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/0615d0d84834",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/2e8ab7a2a8db",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/8ffc7b344587",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b32c07edc",
+    "title": "《创意写作书系精选·更新版》（套装共40册）",
+    "country": "中国",
+    "author": "",
+    "intro": "这套书系是国内首次引进的关于美国创意写作的丛书，旨在帮助读者克服写作障碍，学习写作技巧，规划写作生涯。内容涵盖文学创作的各个方面，包括小说创作、诗歌创作、剧本创作等，适合不同层次的写作爱好者。书系内容丰富，涉及面广，从基本定义与概念到具体技巧，为读者提供了全面的学习指导。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/F4CW1m8WnaGR",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833351502708817_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833351578263629_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833351532113935_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1J2jO2JhM0s5mZ2mzPKklug?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1ZK8GwT3fW2Fs4tPyHplm7A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1Ardq-uASSBF7mis9-1CpBw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/24e58794f506",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/154155bda10a",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/d4b893335f5d",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "ba6a837a4",
+    "title": "《创造力曲线》",
+    "country": "美国",
+    "author": "艾伦·甘尼特",
+    "intro": "艾伦·甘尼特所著的《创造力曲线》深入探讨了创造力的发展规律，通过大数据分析揭示了创造力随时间变化的曲线，为读者提供了理解创造力兴衰的全新视角。书中，甘尼特采访了众多领域专家，结合丰富案例，提炼出“创造力四法则”，帮助读者在个人和职业发展中更好地发挥创造力。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/EYXWvTJOI1MO",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833351523745858_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833351527940159_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/17p7ONxHW_99D9eMOiOM_Bg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1mbR5E0s3Nm1avjVfXICiCg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/836f51089aa3",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/a1754cb53522",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b0f138814",
+    "title": "《创造你的成长空间》",
+    "country": "英国",
+    "author": "德里克·德雷珀",
+    "intro": "德里克·德雷珀凭借多年企业咨询培训经验，从心理和咨询角度出发，结合个人发展与心理学，引导读者找到焦虑根源，学会深度思考，为自己创造成长空间，实现自我成长。书中强调空间是个人进步的基础，通过制定个人发展战略，包括确定目标、制定计划、反思纠错，帮助读者在忙碌与压力中找到喘息与成长的机会。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/qqH8DELDdr8W",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833351460819018_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833351548846114_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833351523721298_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1hmTMjvQs6GBS66eBkLOJlg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1CdE0d-NudssT94_1epSKdQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1XA8OJTJfydRsOVYDUOMZHw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/1a205128d306",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/ca9a5723d70d",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/ffcf4377e258",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b4292a0f5",
+    "title": "《创造时间》",
+    "country": "美国",
+    "author": "杰克·纳普&约翰·泽拉茨基",
+    "intro": "杰克·纳普与约翰·泽拉茨基在《创造时间》中分享如何为重要的人和事创造时间，而非在有限的时间里做更多事情。书中提出四步法：挑选重点、打败分心、保持活力和反思调整，帮助读者构建适合自己的日常时间体系，减少忙碌和分心，更好地掌握并享受生活。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/WNvhFEXX7Emk",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833351515353131_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833351527923790_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1qAx1kkFhgJWIrWT6ZoYn6Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1e2HugEgPzJEdgk2tvEJTsw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/3f46f5649747",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/653bff0cf036",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "ba2970174",
+    "title": "《创造与创新思维系列》（6册装）",
+    "country": "中国",
+    "author": "",
+    "intro": "本书系由多位国际知名作者共同撰写，涵盖创新思维、创造力培养等主题，旨在帮助读者深入了解创新思维的本质和运用。书中结合实际案例，探讨如何激发个人潜能，提升团队创造力，并为企业带来新的发展机遇。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/1KCES0qd3HIp",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833351465013308_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833351540514902_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1_btD_s00C9fh7p-kbGsxJQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1xabxDy25Q-zb2Wl0c9vDpw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/073bda00c248",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/8d8702a883b2",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bf05bfb35",
+    "title": "《创作者》",
+    "country": "中国",
+    "author": "张宁",
+    "intro": "本书以创作者和平台战略规划者的双重视角，深入探讨内容行业，为平台运营者和内容生产者提供指导。聚焦创作者这一群体，分析其创作形式、分享内容、见解技能，揭示不同类型创作者的特点和价值。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/OlhKJdrCrvWw",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833351435653121_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833351506948112_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/16s1-6GS87NOoxONk6jo_YQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1FnJcZaUe9tT2mh2640V3_A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/d671d30317d5",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/ae424bd9a3fb",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b8422963b",
+    "title": "《传奇作家张爱玲经典小说集》（全5卷）",
+    "country": "中国",
+    "author": "张爱玲",
+    "intro": "张爱玲经典小说集全五卷收录了她1943至1944年间创作的中短篇小说，包括《倾城之恋》、《第一炉香》等作品，展现了张爱玲独特的文学风格和对人性的深刻洞察。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/pTXO5JJ4zsT0",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833356049375296_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833356041007139_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1KsTaRpQVWhbBW69UldIsQg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/11lM7ZYgvbSujAdCyFw1lNg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/6154958abb95",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/8c8741f2e09f",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bd971e514",
+    "title": "《传染病与人类历史》",
+    "country": "美国",
+    "author": "约书亚·S·卢米斯",
+    "intro": "本书以传染病为视角，探讨了从文明起源到21世纪人类历史的发展。作者约书亚·S·卢米斯通过丰富的历史资料，揭示了传染病对人类文明进程的影响，以及人类如何与疾病抗争。书中不仅介绍了显微镜的发明、约翰斯诺的霍乱地图等医学地理学及传染学的基本研究方法，还探讨了青蒿素在疟疾治疗中的重要作用，以及全球20种传染病的追踪史。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/O8dzsv8idSAM",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833353679605813_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833353704771594_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833353692196919_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1A39FmzNOA5CFTQkhpmdR3A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1AorQEKPkjfG5CytzYvcByw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1mDNgUt5sHK9vwsEDdKfVFQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/f95e5fb3b268",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/ac6dac3c836b",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/2010d61b6fa4",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bb718e6ff",
+    "title": "《传统文化大师经典》（套装四册）",
+    "country": "中国",
+    "author": "",
+    "intro": "这套书收录了53项主题，530篇选文，以百字版《古文观止》为启蒙读物，拉近读者与经典文言文的距离。87岁老编辑钟叔河先生凭借69年出版经验，为教育孙辈而编撰，旨在读古文、学作文。内容涵盖庄子秋水望洋兴叹等经典篇章，以及庄子列御寇等译文，深入浅出地解读传统文化国学经典。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/mjdd2rOMtcmC",
+    "added": "2026-12-17",
+    "c1": "#7a5a2e",
+    "c2": "#efe2c4",
+    "style": 2,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833353746706476_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833353788661858_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1XXPhzfa0NE0ZOKVi86QuYg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1ebgld7GUDZHw3LLZrf3_PQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/10a22d1a37fc",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/41cfa917a905",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b7f46b2b4",
+    "title": "《传统应该这样读系列》（共6册）",
+    "country": "中国",
+    "author": "",
+    "intro": "这套《传统应该这样读系列》共6册，旨在提升传统文化素养。包括《宋词应该这样读》等，深入研习中华传统文化经典，如《史记》等，通过批判性视角加深对历史的理解。同时，关注家庭教育，如《三字经》等，探讨亲子共读的重要性。适合对传统文化有兴趣的读者。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/MLgZNJIY0fus",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833353692184652_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833353738330200_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833353696374863_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1hgSi_MEAShB6k_XytlINhA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/17NvJAhLfzYeWNUrM6M4blQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1sAvNRJbzWCr8PEcxe15w_A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/f09f22610618",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/bab4a6983707",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/0c79ddc730fa",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b8538ac45",
+    "title": "《传习录》",
+    "country": "明朝",
+    "author": "王阳明",
+    "intro": "《传习录》是明代哲学家王阳明的著作，记录了他的思想言论和教学实践，涉及心学、修身、治国等多个方面，对后世影响深远。书中王阳明阐述了他的心学理论，强调知行合一，主张通过内省修身达到道德完善和社会和谐。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/QOZ1DQp1TUBq",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833353692188679_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1b9PidLEa95ZNDfLuk5HosQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/83ea59aed274",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bb67c392c",
+    "title": "《传习录》（全本全注全译）",
+    "country": "明朝",
+    "author": "王阳明",
+    "intro": "明代思想家王阳明弟子辑录其讲学言论及书信汇编而成的哲学著作，系统阐述“心即理”“知行合一”等心学核心主张，涵盖格物致知、天道人伦等哲学命题，通过立志修心、仁爱至诚等角度解析心学体系，为研究阳明学派思想提供了基础文献的现代注解版本。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/WVyfJvwneN2O",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833353717366813_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833353746718778_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/18B0zGEhav5JxZmDUJHxeLw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1BWNajCh1zJOxzON2rSRJoQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/d554cdb2dcae",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/15ba743735be",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bce8e4a90",
+    "title": "《穿越百年中东》",
+    "country": "中国",
+    "author": "郭建龙",
+    "intro": "郭建龙所著《穿越百年中东》以百年中东历史为经纬，深入剖析中东现代化进程中的世俗化问题，探讨阴谋论在中东社会中的影响，通过作者的现场观察与历史回溯，展现中东地区复杂多变的社会现象和民族矛盾。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/GPr13Tb6eHfi",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833356045197325_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833356074561547_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833356120694814_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1_G2xbTGxPYHehRUUffBGrA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1XVtZe5n1juD0tzPUnhoEOA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1SE_fapV5mBZVwwEW3dEXew?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/de3b6c930146",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/46edfe5d3e36",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/cc72fb3f7017",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "be2a59c08",
+    "title": "《穿越古埃及：古文明陨落》（索恩系列·全7册）",
+    "country": "中国",
+    "author": "",
+    "intro": "本书以古埃及为背景，讲述了主人公穿越时空，亲历古文明陨落的故事。通过独特的视角，展现了古埃及的辉煌与衰落，揭示了历史变迁中的种种奥秘。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/KoHlBrBlc1nj",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833355999051869_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1sX6NBaXlPzNr95QsvERv-g?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/7aa6076d8bfc",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b2e313528",
+    "title": "《穿越喜马拉雅山的信鸽》",
+    "country": "美国",
+    "author": "慕克吉",
+    "intro": "在加尔各答，小男孩与花颈鸽共度成长岁月，鸽子因颈上彩虹羽毛得名。一战中，男孩立志将鸽训练成信鸽王，鸽子历经磨难，勇敢拯救同伴，在暴风雨中迷航，战场穿越枪林弹雨。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/AHII92TtBWH9",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833356036792353_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1PTJ8iCXYuFdFxH5J_dlcqg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/98c5ba93233d",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bfbdb3f51",
+    "title": "《楚汉双雄》",
+    "country": "中国",
+    "author": "渤海小吏",
+    "intro": "本书以楚汉争霸为背景，深入探讨了秦末农民战争后期，项羽与刘邦两大势力之间的争斗。作者渤海小吏以独特的视角，揭示了鸿门宴上的悬念，剖析了刘邦军事崛起的秘密，并探讨了韩信背水一战的胜利原因。书中不仅讲述了这段历史的精彩片段，还深入分析了旧制度与新欲望之间的矛盾，为读者呈现了一段波澜壮阔的历史画卷。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/4CmDNZFjCDos",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833356099715145_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833356066156632_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "TXT",
+        "url": "https://www.guangyapan.com/s/1979833356074500103_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/12DobImNwsmco7NrqeCIy7A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "PDF",
+        "url": "https://pan.baidu.com/s/1-ideM-KIWLDX-s_afk-Tdw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "TXT",
+        "url": "https://pan.baidu.com/s/1qRfYjgVriuMngGuiH5Vi8g?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/718dde5e682d",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/ea299494397c",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "TXT",
+        "url": "https://pan.quark.cn/s/5b3acb4bec3d",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b075bb1d0",
+    "title": "《出门买蛋去》",
+    "country": "中国",
+    "author": "小川糸",
+    "intro": "日本知名疗愈作家小川糸以日记形式呈现日常生活，细腻笔触温暖文字记录平凡生活的点点滴滴，透过疗愈文笔，以两个人加一条狗的简单生活，治愈受伤的自己，影响无数人。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/ZkwQIndEp3DV",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833358163304515_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833356317818954_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1SK3ChszyXorIUMlJVKWi3w?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1OO7W6cITEl5cfcFNm9gZWQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/5608e4d0dda3",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/4e9f64f9bd98",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "be3892684",
+    "title": "《纯真年代》",
+    "country": "美国",
+    "author": "伊迪丝·华顿",
+    "intro": "美国作家伊迪丝·华顿的代表作《纯真年代》以19世纪末纽约上流社会为背景，讲述了一对青梅竹马的恋人因社会地位和道德观念的冲突而无法走到一起的故事，展现了当时社会的虚伪与道德困境。作品以其细腻的笔触和深刻的洞察力，赢得了普利策小说奖，并改编为同名电影。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/7xuDHvWBBFMJ",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833351452426309_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1QJ99oRC8EYdulSMORPhp8Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/e2bc61c58ca0",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bc838a424",
+    "title": "《春之祭》",
+    "country": "加拿大",
+    "author": "莫德里斯·埃克斯坦斯",
+    "intro": "《春之祭》是一部加拿大作家莫德里斯·埃克斯坦斯的文学作品，以春季节日为背景，描绘了一群年轻人在传统仪式中寻求自我认同和生命意义的旅程。作品深入探讨了青春期的迷茫与探索，展现了主人公们在成长过程中所面临的内心冲突和外部压力。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/kbkc8NbY8Xjz",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833351553085468_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1VdiIS6-Y910q6IVWuEFtNw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/e93c6d2dede2",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b3c0e82dc",
+    "title": "《出圈儿》",
+    "country": "美国",
+    "author": "莎莉·霍格斯黑德",
+    "intro": "这本书讲述了一个关于成长与自我发现的故事，主角在面临生活困境时，通过不断探索和挑战，最终实现了自我突破。作者以独特的视角，描绘了主人公在成长过程中所经历的种种挑战和困惑，以及如何通过努力和坚持，走出自己的舒适圈，实现人生价值。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/VHlbaU6pagLg",
+    "added": "2026-12-17",
+    "c1": "#8a4a2f",
+    "c2": "#f2e0c8",
+    "style": 1,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833356301041668_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833356301058098_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833356259110920_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/187O9YjkLc6Uitt-Qz45b_Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1XWRDVD7CfOHjCcbP24N72Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1x9jB2oQ0ZYihCPaJTOpoMg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/57e12e4cab9d",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/35fd04d63461",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/81f6b5832071",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b981f0714",
+    "title": "《出身：不平等的选拔与精英的自我复制》",
+    "country": "美国",
+    "author": "劳伦·A·里韦拉",
+    "intro": "本书探讨不平等选拔与精英阶层自我复制现象，作者劳伦·A·里韦拉深入分析阶层固化问题，揭示阻碍穷人摆脱贫困和助力富人维持富有的因素。书中以美国为例，探讨名校毕业、成绩优异是否足以顺利进入精英阶层，引发对教育、社会阶层流动的思考。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/bpambjLzsv5A",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833356322021400_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833356313620484_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1RbwTQzp0AEnEOgdc-XxtAg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1hidLaqaPVtpYbPGgAdde7w?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/daa99462a336",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/b9b993a2c9f5",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bd03c5630",
+    "title": "《厨艺的常识》",
+    "country": "美国",
+    "author": "迈克尔·鲁尔曼",
+    "intro": "《厨艺的常识》由美国作家迈克尔·鲁尔曼所著，深入浅出地解析了烹饪的基本原理和技巧，适合对厨艺感兴趣的读者。书中不仅介绍了食材的选择、处理和烹饪方法，还探讨了食物的历史和文化背景，为读者提供了全面而实用的厨艺知识。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/Wf7jzU9c9tNz",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833356284256284_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833356078759936_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/14meuv7_XzAj8dsFYqVcPOw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1iaB6nTyYsh69VbGCjO9ciQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/fce4ea0d7a69",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/63424b52c953",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b0935f407",
+    "title": "《刺局》（全六册）",
+    "country": "中国",
+    "author": "圆太极",
+    "intro": "《刺局》是一部与《鬼吹灯》、《盗墓笔记》齐名的网络热门小说，由作家圆太极原著。小说以维护离恨谷荣誉为背景，讲述了离恨谷决定再行刺局的故事，融合了悬疑、冒险等元素，引人入胜。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/LxQIFn1DcvVd",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833349195841573_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833349271339010_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833349174919219_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1qkW-Ytz9COAOq6tastLa9A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1cODmkUw_k-2oz3Ayitskeg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1wq80DS0hZq3zR3pkO5xfAw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/dc0279b8f6ff",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/b2d378a3d15b",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/b347130dcb21",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "be2424294",
+    "title": "《刺客信条全集》（全13册）",
+    "country": "中国",
+    "author": "",
+    "intro": "育碧公司开发的动作冒险游戏《刺客信条》系列，玩家扮演刺客阿泰尔穿越中世纪耶路撒冷、大革命时期法国等地，体验先祖的记忆与技巧，对抗敌对的圣殿骑士组织。故事以未来科幻为背景，主角Desmond Miles的祖先Altair成为关键，通过基因记忆技术揭示刺客与圣殿骑士的千年斗争。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/wdd2n8zKQbRd",
+    "added": "2026-12-17",
+    "c1": "#8a4a2f",
+    "c2": "#f2e0c8",
+    "style": 1,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833349262991458_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833349204275260_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1MSwbNej5PnMaLtzN73PmVQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1hqErg_ilFDZ3-tsftexpRw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/f86671e96284",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/62da95add93e",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b2b5e93d7",
+    "title": "《此生多欢慰》（2021新版）",
+    "country": "中国",
+    "author": "丰子恺",
+    "intro": "此书为丰子恺所著，以散文形式记录了作者的人生感悟和情感体验，以平实的语言描绘了生活中的点滴美好，展现了作者对生活的热爱和对人性的深刻洞察。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/bFvRUD9kaBkS",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833351465017408_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833349225263113_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833349204291605_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1bdPWX2aZ_hvy7pC53J1A3g?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/145FhXR0AMRkC7KQZ48fxhA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/18OLiUdLzvVMnTh6ctpe9xA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/986ed54152d6",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/1b727b953225",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/ec9419344e5b",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bc8b4a6cc",
+    "title": "《此心光明，万事可成》",
+    "country": "中国",
+    "author": "侯文凯",
+    "intro": "本书以“此心光明，万事可成”为主题，探讨人生信念与成功之道。作者侯文凯通过丰富案例和深入分析，阐述坚定信念、积极心态对个人成长和事业成就的重要性。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/huF8lAGLQEme",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833349174931458_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833349145571413_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833349246173222_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1oZyTdeJ7-TU2YDcl2yOmqg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1H29bH-nvkuuluyxy9HE_VA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "PDF",
+        "url": "https://pan.baidu.com/s/1Ob4NWRe0JhExbcW2uNXNKw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/8a4fe92e27ea",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/a4b5c7e6075f",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/490982fc700f",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "ba44fc410",
+    "title": "《从0.1到1.0：不用药，不开刀，也能拥有好视力》",
+    "country": "日本",
+    "author": "今野清志",
+    "intro": "本书介绍了一种无需药物和手术的视力恢复方法，作者今野清志结合自身经验和研究成果，详细阐述了视力恢复的原理和步骤，旨在帮助读者通过科学的方法改善视力，重获清晰视野。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/TIwDnJuixZ2g",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833349174915099_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833349162328121_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1ArPYHn21165H5VrEPXVDOw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1mmh2vvyUbJABbdyc7J2Fuw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/0d7b9b654edb",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/13613e4b68b8",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bf88b9919",
+    "title": "《从0到1打造个人品牌》",
+    "country": "中国",
+    "author": "王一九",
+    "intro": "本书深入探讨个人品牌构建的五大步骤，强调知识体系的重要性，旨在帮助读者从零开始打造个人品牌。作者王一九结合自身经验，阐述如何明确专业领域和优势，构建个人品牌定位，并通过实操案例分享，为读者提供实用指导。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/d1YcOh7qoOK1",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833349195898959_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833349183258719_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1AluGDMoN6ekgohb1HfIicA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1PdgHYSia9yngeWfUPrdI7w?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/e6ad5f1c1c5c",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/7245e0a71fbb",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bb8e96cf9",
+    "title": "《从1到N：企业如何实现持续高速增长》",
+    "country": "美国",
+    "author": "艾伦·罗斯&杰森·勒姆金",
+    "intro": "本书深入探讨企业如何从单一市场成功扩展到多个市场，艾伦·罗斯和杰森·勒姆金结合实际案例，分析了企业实现持续高速增长的关键策略和步骤。书中不仅提供了理论框架，还结合了丰富的实践经验和成功案例，为企业管理者提供了宝贵的指导。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/FvcsdD8k81Eq",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833346817712157_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833346746417160_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1PZZ5OCQz4XexnWOGoQLWsw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1zV6bw3dQwMM89hFNdlPLxA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/2ce4487c38ef",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/8ccfef44cd0f",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bc9759b2c",
+    "title": "《从1G到5G：移动通信如何改变世界》",
+    "country": "中国",
+    "author": "王建宙",
+    "intro": "王建宙，曾担任中国移动总裁、董事长，中国联通董事长兼总裁，以其丰富的行业经验撰写了《从1G到5G：移动通信如何改变世界》，该书深入浅出地介绍了移动通信技术从1G到5G的发展历程，阐述了移动通信技术如何深刻影响和改变世界，以及5G时代带来的机遇与挑战。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/2xfF59PgsPPu",
+    "added": "2026-12-17",
+    "c1": "#6b3550",
+    "c2": "#f0dcd0",
+    "style": 3,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833349128794123_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833349187510272_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1Pp-KIay2O84O5SzyG9CHlw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1fdm_YrbqrQQWeqkOriLjSQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/a507aa39628b",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/87e67553c426",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bd43f6f86",
+    "title": "《从常青藤到华尔街》",
+    "country": "中国",
+    "author": "刘佳妮",
+    "intro": "一个中国女孩的留美十年，讲述她在常青藤名校和华尔街金融行业的奋斗历程，分享作者在美国求学、工作、生活的宝贵经验，涵盖教育制度、文化差异、职业发展等多方面内容，为心怀美国留学梦的中国家庭提供参考。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/oPoaK3LCpYdE",
+    "added": "2026-12-17",
+    "c1": "#7a5a2e",
+    "c2": "#efe2c4",
+    "style": 2,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833346809348145_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833346759000129_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833346767400994_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1wpzmGmw-9JHe2tdz3E1gQA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1KwN0s4rrthpT-epBOzp6YQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/19rg7Pmmb2oXUjyJwbYUGJg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/22d9e1356630",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/03945dc67355",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/761f11e842c5",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b9795dfbd",
+    "title": "《从此以后｜心》",
+    "country": "日本",
+    "author": "夏目漱石",
+    "intro": "夏目漱石的作品《从此以后》描绘了变革时代下的爱情幻灭，通过主人公的内心挣扎和成长，展现了个人与社会、传统与现代的冲突。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/iCY4EHQHSwtv",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833346754809947_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833346817724502_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1I0Pikd9Rhz9283sSoHvp-g?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1PxRom2gVbWxGcY9C0oP5XA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/7dac2fd02789",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/f5c5d34fb6f4",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "ba0f2d490",
+    "title": "《从大历史的角度解读蒋介石日记》",
+    "country": "美国",
+    "author": "黄仁宇",
+    "intro": "黄仁宇以大历史视角解读蒋介石日记，深入剖析蒋介石个人经历与时代变迁的交织，展现蒋介石在政治、军事、文化等多方面的复杂形象。通过对蒋介石日记的细致解读，黄仁宇揭示了蒋介石在历史进程中的角色与影响，为读者呈现一个更为全面的历史人物。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/uF9vqUoU16Db",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833346805088265_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833346788356096_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833346775769139_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833346855419963_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1ZbtZnZR2VgAiqcyOlceXbQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1AhCR5gZDD0VT8Myd52FRpA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/0fa1f3dd9f3d",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/83a3f2e2f2d1",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/21591fecb281",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/28edaf877901",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b51ac52f4",
+    "title": "《从点子到产品》",
+    "country": "中国",
+    "author": "刘飞",
+    "intro": "本书以产品经理的价值观与方法论为主线，深入探讨了从点子到产品的全过程。作者刘飞详细阐述了产品经理在构思、设计、实施和优化产品时所需考虑的问题，以及解决问题的思路和方法。书中分为三部分，第一部分讲述从点子到具体方案的步骤，第二部分讲述如何进行需求分析和功能设计，第三部分讲述实施方案过程中的方法和管理技巧。适合产品经理、设计师和创业者阅读。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/9enfaD4tGmxk",
+    "added": "2026-12-17",
+    "c1": "#7a5a2e",
+    "c2": "#efe2c4",
+    "style": 2,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833346750627857_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833346792570940_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1CG0EP9N_7tEucaeAg4WFYQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1q47TxvxiijU6b_CfPQTh5Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/c290d3053328",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/323cf411b1fc",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bde6a5988",
+    "title": "《从工匠到艺术家：20世纪的中国美术陶瓷从业者》",
+    "country": "中国",
+    "author": "黎丽明",
+    "intro": "本书以江西景德镇和广东石湾的美术陶瓷从业者为案例，深入探讨了20世纪中国美术陶瓷从业者从工匠到艺术家的转变过程，展现了这一时期中国美术陶瓷的繁荣与发展。作者黎丽明通过丰富的史料和生动的叙述，揭示了从业者们在艺术追求与生存困境中的挣扎与成长，为读者呈现了一幅生动的历史画卷。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/bObph4FgSJBt",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833346771591226_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833346800939052_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833346758950950_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1qGlw-woE_tHX1kEvd9y5YA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1hqVCmAulx4NuUgnZvnlJzg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1G9o6padjgVEFAKMuLZiLLg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/03562dd87c2d",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/ce4edf79c4cb",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/1207bb37d056",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b0b64a305",
+    "title": "《从汉城到燕京：朝鲜使者眼中的东亚世界：1592—1780》",
+    "country": "中国",
+    "author": "吴政纬",
+    "intro": "本书以朝鲜使者视角，描绘了1592至1780年间东亚世界的变迁。作者吴政纬通过详实的史料，展现了朝鲜使者对当时东亚各国政治、经济、文化的观察与思考，揭示了东亚各国之间的互动与冲突。书中不仅记录了朝鲜使者在中国的见闻，还反映了朝鲜国内的社会状况，为研究东亚历史提供了独特的视角。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/JtFoFNifPZG6",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833346784174119_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833346805129264_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1GNaoYjK-acQp1x142hwLdw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1OTfEgpwRCJmWN-v6ORGmTA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/c6fb6bdf8c27",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/afe0830f8292",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b9ca8c14b",
+    "title": "《从赫尔利到马歇尔：美国调处国共矛盾始末》（第3版）",
+    "country": "中国",
+    "author": "牛军",
+    "intro": "本书详细讲述了美国在国共内战期间调处国共矛盾的历史过程，以牛军主持的国家社会科学基金项目为背景，深入分析了美国在国共矛盾中的角色和影响，揭示了赫尔利与马歇尔在调处过程中的策略与成效，为理解中美关系及国共内战提供了重要视角。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/tATWjoySz65F",
+    "added": "2026-12-17",
+    "c1": "#2f4a6b",
+    "c2": "#e3d9c6",
+    "style": 2,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833346813517880_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/11BjS9WXil41WJeQ9eC7CeQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/f28ec05db84a",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b9eae3e51",
+    "title": "《从胡地到戎墟：安史之乱与河北胡化问题研究》",
+    "country": "中国",
+    "author": "王炳文",
+    "intro": "本书深入探讨安史之乱与河北胡化问题，结合政治史、民族史维度，细致揭示了安史之乱前河北地区的胡化现象，关注幽营地区胡人的多元互动，将安史之乱后的河北胡化分为北部幽州地区和南部河北道，呈现了复杂的历史风貌。作者王炳文的研究为理解唐代历史提供了新的视角。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/DnWp0QNiirUT",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833346821922892_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833344884162629_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1gSMxdBVzFL-BZoN6PriEqQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1mmyYhXYHBQB4pu7wf9f2UA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/17d8aedae7ea",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/94253e59084b",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b86d70f10",
+    "title": "《从江户到东京：小人物们的明治维新》",
+    "country": "日本",
+    "author": "横山百合子",
+    "intro": "本书以日本明治维新为背景，通过讲述小人物们的经历，展现了这一历史时期的社会变迁。作者横山百合子以细腻的笔触描绘了普通民众在维新过程中的挣扎与希望，揭示了明治维新的复杂性和多面性。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/S7iNAUU7CaCv",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833344900935733_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833344972218403_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833344896720940_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1BpihcXbKlWaaeTn6_8VAaQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1Txd8YM3yL6IYSobphQMEeA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1ubKP3pL27eQxgsWv_Oa1pQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/38b0ed7effbd",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/c774c071edc2",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/77f8c043cf4d",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bc00285b8",
+    "title": "《从惊奇开始：青少年哲学第一课》",
+    "country": "中国",
+    "author": "",
+    "intro": "本书由刘擎等高校哲学系教师撰写，针对青少年，以自我、生命、幸福等经典哲学问题为切入点，通过情景化讲述和日常生活例子，将抽象哲学概念转化为生动内容，旨在启发青少年对哲学的思考和探索。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/rmGrvJdWuaJj",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833344867369044_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833344930234373_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833344867373126_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1HC3XwYvbdEXu_rxnkQsetw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/12Otr6_5w-p16fsArdZF_9A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "PDF",
+        "url": "https://pan.baidu.com/s/1OuKmtfZKMaCB1VormTGHOA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/be4818179d32",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/08b4f73eecf4",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/aab0aa677452",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bca9f0a8f",
+    "title": "《从零开始做餐饮：餐饮开店经营实战指南》",
+    "country": "中国",
+    "author": "宋宣",
+    "intro": "本书由西贝餐饮集团原副总裁、勺子课堂创始人/CEO宋宣所著，针对餐饮开店经营实战提供全面指南。作者结合自身丰富经验，深入剖析餐饮行业现状，从选址、装修、菜品、营销等方面，为读者提供实用策略。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/Qb6M7v1zrycv",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833344951263326_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833344913522695_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1rIwDu_d9u56KAH25a8xs4Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/11Z4_48qpmG3CRP-9pQOFtA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/ce11b5b3f8c0",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/698a49f998f9",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b4ef69ae0",
+    "title": "《从历史到传说：被“定义”的哥特》",
+    "country": "英国",
+    "author": "戴维·M·格温",
+    "intro": "本书探讨哥特人从历史到传说中的演变，作者戴维·M·格温通过梳理史料，阐述哥特人攻占罗马及其后历史发展，揭示真实哥特与后世文化定义之间的分裂，关注哥特人在后世传说中的形象。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/VILnCtJT5mZK",
+    "added": "2026-12-17",
+    "c1": "#7a5a2e",
+    "c2": "#efe2c4",
+    "style": 2,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833344913457187_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833344867373128_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1faxgyA2qSxHh-oKA7Gx8rg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1gUUoYFS_X6dGDHACxSibKw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/0ceea7c29e1b",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/65bff4a02706",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bb257de58",
+    "title": "《聪明的老板不苛责摸鱼的人》",
+    "country": "中国",
+    "author": "哎呀我兔",
+    "intro": "本书以漫画形式展现，由哎呀我兔创作，以40余篇风格鲜明、主题明确的漫画组成，内容涵盖职场、社交等方面。作品以轻松幽默的方式，讲述职场中摸鱼现象，强调聪明的老板不苛责摸鱼的人，传递职场正能量，适合职场人士阅读。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/z8OIrZp5bCh0",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833349212663894_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833349212659800_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1MavWl7MUQBoLWehCngbheQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1-6yewLn6W10_7F_WK-TRKw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/8ef1feff9d14",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/176a9ea8d854",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b696925b0",
+    "title": "《从那霸到上海》",
+    "country": "中国",
+    "author": "孙歌",
+    "intro": "孙歌的《从那霸到上海》以独特的视角探讨了在临界状态中生活的体验，通过主人公的旅程，展现了从日本那霸到上海的生活变迁，以及个体在全球化背景下的身份认同与文化冲突。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/EwF672a4f406",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833344854736963_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833344867381284_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1vunVjYAVBpfjiLApShNt5Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1v4q1wZcNndxyrSPhhLyVjw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/11c2a5559d8c",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/19eb8fdac2ec",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b5a7a8030",
+    "title": "《从前的中国》",
+    "country": "日本",
+    "author": "竹内康浩",
+    "intro": "日本学者竹内康浩以古代普通中国人的生活为视角，研究中国古代社会，关注家、家族与普通百姓的民生，通过个体与家族的关系，勾勒出从前中国人的生活画卷，试图连接历史因果点，展现一幅生动的历史画卷。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/e8Sl01kvep9B",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833344884146259_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1A6eyJZfhgsCloB_vdfuOIQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/21bde8418c0d",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b1c7e0690",
+    "title": "《从石器时代到太空时代：彩图版人类简史》",
+    "country": "美国",
+    "author": "帕梅拉·D·托勒",
+    "intro": "本书图文并茂地呈现了人类从石器时代到太空时代的历史画卷，以美国历史频道同名系列节目为基础，深入浅出地讲述了人类文明的发展历程，包括重要事件、文化变迁和科技进步，适合对人类历史感兴趣的读者阅读。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/gXMZfZz5gQHH",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833344884158469_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833344858992685_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833344921845765_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "TXT",
+        "url": "https://www.guangyapan.com/s/1979833344884162627_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1TvcVQpmxRFfSx6KdUbSEAw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1q3dF8d2_GFKKfAxJIlGjhA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "PDF",
+        "url": "https://pan.baidu.com/s/1OkMhUDDpWAaXAFdRrzgsVw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "TXT",
+        "url": "https://pan.baidu.com/s/1IrN_8YsDnLgNC1YkzcY2_Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/c897047e10cf",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/186b3910f84c",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/bf79208f2770",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "TXT",
+        "url": "https://pan.quark.cn/s/88f6fe489abb",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b428715a4",
+    "title": "《从受欢迎到被需要》",
+    "country": "中国",
+    "author": "张萌",
+    "intro": "本书探讨如何从受欢迎到被需要，强调价值在社交中的重要性。作者张萌通过高情商思维修炼指南，帮助读者突破认知误区，打造核心竞争力。书中指出，受欢迎与被需要的区别在于价值，并强调解决问题的能力和团队合作能力是被需要的关键。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/SFanF9XMMoQ1",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833344754122812_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833344804462619_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1HDXbuzU_NTntoohC4xjqaQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1A9AQ1GvTDESiv81UJVJoIA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/4fe31053ed68",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/9d8e519fa52e",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bff643f6c",
+    "title": "《从犀牛到独角兽：传统企业如何实现数字化转型》",
+    "country": "俄罗斯",
+    "author": "维克多·奥洛夫斯基&弗拉基米尔·科罗夫金",
+    "intro": "本书深入探讨传统企业如何实现数字化转型，作者维克多·奥洛夫斯基和弗拉基米尔·科罗夫金从独角兽企业优势、转型陷阱及策略等方面进行系统性总结，为传统企业转型提供实用指导。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/m9szECFvNj7F",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833340371083330_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833340253646885_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/16eu4CWxJCT49j6Kl6S607Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1jQo7v-usH-jobCqnZAov0g?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/a412e1ddfd82",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/badd975406e8",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b25fd4767",
+    "title": "《从这里读懂第三帝国》（套装共12册）",
+    "country": "中国",
+    "author": "",
+    "intro": "套装共12册的《从这里读懂第三帝国》深入剖析纳粹德国兴衰历程，详述1933年至1945年德国政权、德军、纳粹、二战等历史细节，揭示希特勒统治下的狂热与真相，为读者呈现一部权威的纳粹德国史。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/puqbMpWXutmn",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833340354293843_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833340312346662_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1HdaheMnkspUxrO9NS8lpmg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1-H7tqes02QfYFUvcLrb2Xw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/66237ee17889",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/c07d232c916c",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b18cf81f0",
+    "title": "《从中州到钱塘：虞云国说宋朝》",
+    "country": "中国",
+    "author": "虞云国",
+    "intro": "虞云国以独特的视角，带领读者从地理变迁的角度解读宋朝历史，深入剖析了从中州到钱塘的地理变迁对宋朝政治、经济、文化等方面的影响。书中以丰富的史料和生动的叙述，展现了宋朝的繁荣与衰落，以及社会各阶层的生活状态。作者以严谨的治学态度，为读者呈现了一幅生动的历史画卷。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/BGZLdr4XP2PM",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833340358488113_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833340274622485_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833340362702906_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833340308156464_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1pJaNQrPWZ9aBIcqovqzsRg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1LXgL2ooBHnrUDwvj1KhJ_w?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1113M4DkLJrIME8WHUGSEvA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "PDF",
+        "url": "https://pan.baidu.com/s/1bL_niF7sdfSD1JwueLkfZg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/68f906dd70c2",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/e581fd319437",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/d08a3f1a892e",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/a356c7952510",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b182c5ad8",
+    "title": "《从“天下”国家到民族国家：历史中国的认知与实践》",
+    "country": "日本",
+    "author": "王柯",
+    "intro": "本书探讨中国多民族统一国家的思想形成与发展，作者王柯教授从先秦时代的历史背景出发，揭示了中国从“天下”国家到民族国家的认知与实践轨迹，深入分析了中国民族问题的成因与解决路径。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/fAhFq9vU0EnX",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833349166530598_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833349242036286_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1saQt2Xu_8ThTKVEQeUce8A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/17Hrvm1VETGDn0XF2AE0CiA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/32e8a15d5f98",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/62cc53ec9d4c",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "beff0e47b",
+    "title": "《粗糙食堂》",
+    "country": "中国",
+    "author": "莲小兔",
+    "intro": "莲小兔所著《粗糙食堂》描绘了都市生活中的一角，通过讲述主人公在一家小餐馆的日常，展现了普通人在平凡生活中的喜怒哀乐，以及面对生活的坚韧与乐观。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/HiLYuDP4erQV",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833340253638684_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1sRVGTDwBhqpau2xmVb-zAw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/3cabcee90950",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "baa873670",
+    "title": "《催化：让一切加速改变》",
+    "country": "美国",
+    "author": "乔纳·伯杰",
+    "intro": "乔纳·伯杰的《催化：让一切加速改变》深入探讨了如何消除阻碍改变的五大障碍，包括心理抗拒、禀赋效应、距离、不确定性和补强证据。书中通过科学研究和案例分析，揭示了如何减轻这些障碍，成为一个有效的催化剂，无论是改变个人、组织还是整个社会。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/LqQxkoyhKWsj",
+    "added": "2026-12-17",
+    "c1": "#6b3550",
+    "c2": "#f0dcd0",
+    "style": 3,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833340362637315_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833340316557386_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833340308111390_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1Jf07l0oKrsCUIrh3GIzsgQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1nnmx6xtRHBWzn0aZJn_LNQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1JWRy1CZiOn6nxiMMv1akzg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/f8c872572904",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/226bcbab638a",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/128fdbcc9e8c",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b5563e6c4",
+    "title": "《崔永元名师作文课》",
+    "country": "中国",
+    "author": "崔永元等",
+    "intro": "本书汇集了崔永元等名师的作文教学经验，旨在帮助读者提升写作能力。通过深入浅出的讲解和丰富的案例，本书为学习者提供了实用的写作技巧和思路，适合广大学生和写作爱好者阅读。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/w55k0J0r7iHy",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833340341723191_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833340333330513_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1lHdkR30c6phRW8zjf969HQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1lvDHj58WYj0V9f_2fOB1Fg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/2b30b1fbeef9",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/da5d7e14b028",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b618e0519",
+    "title": "《存在与时间》",
+    "country": "德国",
+    "author": "马丁·海德格尔",
+    "intro": "《存在与时间》是德国哲学家马丁·海德格尔的代表作，探讨存在与时间的关系，深入分析人类存在的本质。书中，海德格尔提出“存在论”和“时间性”的概念，对传统哲学进行批判性反思，对后世哲学发展产生深远影响。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/CfNhLcmhqsQx",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833340249440325_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833340295573543_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1Vs5nDl7qcIAg2ItTK8mnNQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1yBlbI7XPVcZgME5FsIRSZg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/d67b7f3965ed",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/51fc965ac598",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b0e47d4f0",
+    "title": "《错把妻子当帽子》",
+    "country": "美国",
+    "author": "奥利弗·萨克斯",
+    "intro": "奥利弗·萨克斯的《错把妻子当帽子》以独特的视角探讨了人类认知的复杂性，书中通过讲述主人公在经历了一场意外后，对周围世界的感知发生了扭曲，从而揭示了大脑与心理之间的微妙关系。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/k2UoqagMMvgT",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833340232613890_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833340190711814_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833340194926660_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833340115173400_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1d9ukls5F0HYISZMfOasGgQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1YHefmQRbaNMHLZeMjsiUSQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/12rS4X16Q-mb0feF-Fxm8iA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "PDF",
+        "url": "https://pan.baidu.com/s/1pebnCbOjX5NphyQQTmpXeg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/ffc0e37e851a",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/a9ce9a9b95d2",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/37044baa974c",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/248811d534ad",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "ba1ee8dc8",
+    "title": "《错觉：AI如何通过数据挖掘误导我们》",
+    "country": "美国",
+    "author": "加里·史密斯",
+    "intro": "这本书探讨了人工智能如何通过数据挖掘误导我们，作者加里·史密斯在人工智能和大数据盛行的背景下，揭示了数据挖掘的局限性以及其可能带来的误导。书中指出，人类智能在分辨有理有据和虚假伪造的统计学模型方面至关重要，而数据挖掘作为一项艰巨、危险的人工智能形式，需要我们保持警惕。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/CjkIcwLIGMCn",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833338265542745_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1CiWcbNpwsiDeJ-mLcUBQNg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/ab8073b42635",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bfb778331",
+    "title": "《大奥日本》",
+    "country": "日本",
+    "author": "茂吕美耶",
+    "intro": "茂吕美耶以通俗又不失准确的语言，揭开日本历史上德川幕府权力背后的隐秘，讲述江户城大奥中女性们的人情悲喜，展现幕府时期女性在权力中心的生活与命运。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/khBiEcwBxSSu",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833338282307658_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833338210959370_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1fBfOCfxeWBvc_ysCrCnA3g?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1UNYa1tosL6oI4t_hFudznA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/f7cf291eb20b",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/ef72a6ef5fe5",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b28840098",
+    "title": "《大败局》（共2册）",
+    "country": "中国",
+    "author": "吴晓波",
+    "intro": "这本书深入剖析了中国企业界的一系列失败案例，通过分析这些企业从兴起到衰败的过程，揭示了企业失败背后的深层原因。作者吴晓波以其独特的视角，结合丰富的历史资料和经济学理论，为读者呈现了一幅真实的企业兴衰图景。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/UHiSgyL9HQk9",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833338143850563_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833338160668745_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1nfjoxot5_exoy5z9p0XX6Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1jmWrt9Muot_pIdrIXhQVrQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/2e6c4fa51716",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/3791cff18706",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b7d3c57c4",
+    "title": "《大变局中的机遇：全球新挑战与中国的未来》",
+    "country": "中国",
+    "author": "郑永年",
+    "intro": "本书深入探讨全球新挑战与中国的未来，郑永年立足全球局势动荡、大国博弈加剧的宏观背景，系统梳理当代危机根源，分析中国与美国及西方世界的互动策略，探讨经济内卷的破解之道，展望人工智能时代的发展趋势。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/wVWG8A4th36q",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833338160668747_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833338173276246_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1mcKc-Tae_rzWiIh0FwuCdw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1TX0J5uLHDgmn0jLWEz2sTQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/16c5288f4ac1",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/d4d8a40c54f2",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b751614a4",
+    "title": "《大地三部曲》",
+    "country": "美国",
+    "author": "赛珍珠",
+    "intro": "赛珍珠的《大地三部曲》以同情的笔触描绘了中国农民的生活，包括《大地》、《分家》和《巨人的传人》，讲述了王龙一家在美国的奋斗历程，展现了勤劳朴实的农民形象及其家庭生活，深刻揭示了农民灵魂的几个侧面。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/JX2n26oALprt",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833338110349340_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833338118737954_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1a5PjziK0IMVkeSqH-HHnLg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1-YB29O0DMlZfTX-NFnHdbQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/db4cd68af82c",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/f3c775282ffd",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bd31de228",
+    "title": "《大地上的亲人》",
+    "country": "中国",
+    "author": "黄灯",
+    "intro": "黄灯以自省的视角，记录了自己嫁入丰山村、生在凤形村、长在隘口村的经历，通过亲人的遭遇展现农村生活的复杂图景，探讨中国村庄的变迁与命运抗争。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/ed9S6rKuuSH5",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833338173272065_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833338156498972_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833336180981804_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1JEf0WpaKaxq_AImvFjz6xQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1KNhVwvBRSS3kQv_EOcEjkA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1M0X44F2NStFZTISbVmygow?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/1f1be7e46c26",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/552f706f835d",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/9c37eef70b02",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b0c56f6e8",
+    "title": "《大分流：中国、欧洲与现代世界经济的形成》",
+    "country": "美国",
+    "author": "彭慕兰",
+    "intro": "彭慕兰的《大分流》深入探讨了中国与欧洲在历史发展中的经济差异，揭示了现代世界经济形成的复杂过程。书中通过对比分析，揭示了东西方经济模式的不同，以及这些差异如何影响了全球经济的格局。作者以丰富的历史资料和独特的视角，展现了东西方经济互动的历史轨迹，为理解现代世界经济的形成提供了重要参考。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/HHG2xAZ1rkBg",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833336193564675_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833336122245158_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1m1ZF7ky1AmdUl5a1FysgcA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1Gt9zjYLxqWXRcHZPXJm_dw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/4de2ecbb4973",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/59d33cb80153",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b26b701c1",
+    "title": "《大观红楼3：欧丽娟讲红楼梦》",
+    "country": "中国台湾",
+    "author": "欧丽娟",
+    "intro": "本书为《大观红楼》系列的第三部，由台湾知名红学专家欧丽娟主讲，深入解读《红楼梦》这部古典名著。书中，欧丽娟以其独特的视角和丰富的学术背景，带领读者重新审视这部作品，探讨其深刻的文化内涵和人生哲理。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/HqtMDWOHJdwE",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833336130633826_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833336151556182_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833336180957217_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1MKIf3Y931Kl9CbwJD9u8dw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1GXH_diJllGVZbfJAJ_yrhw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1GF65QsSxbH4fHF9o6fa0Wg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/3289d8a82136",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/692b9aa51616",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/8b06dd82b69d",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b40112da0",
+    "title": "《大观红楼综论卷》",
+    "country": "中国台湾",
+    "author": "欧丽娟",
+    "intro": "本书为欧丽娟教授《大观红楼》系列的第一部，以总论性质深入探讨《红楼梦》主旨、版本、神话、爱情观等，旨在理性认识作品，避免无意义的争辩，为读者提供全面而独到的解读视角。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/jVc88ZkA05Cz",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833336151597133_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "PDF",
+        "url": "https://pan.baidu.com/s/1nv2O7CP9zvaFAN1uCF6d2A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/12d15f73bc68",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b279b78d8",
+    "title": "《大国合集》（套装共4册）",
+    "country": "中国",
+    "author": "",
+    "intro": "这是一套关于大国发展的综合性书籍，涵盖政治、经济、文化等多个方面，以深入浅出的方式探讨各国的历史演变、发展现状及未来趋势，适合对国际关系和全球发展感兴趣的读者阅读。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/L3g1SaB54MAo",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833336151609345_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833336176787530_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1007Xr6sXDYN_HKwDgkskKg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1OLFTvBueSk65dEthgj2oOw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/50acd4021df2",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/c178e34978bf",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bcf7e069e",
+    "title": "《大国脊梁》",
+    "country": "中国",
+    "author": "余玮&吴志菲",
+    "intro": "本书以大国脊梁为主题，通过讲述时代楷模的奋斗故事，展现了砥砺前行的精神风貌。书中收录了多位榜样人物传记，为奋斗者提供精神指引，深入解析了时代楷模的精神内涵。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/ZetUN5xh2B26",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833336113860643_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833336201945135_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1g82-XJesnVtmdjQrRwMaZg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1xZ8EMQd7kvzkilIRkJ4UEg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/3ea15c7f6d04",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/eb08d85f1d10",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bc217f950",
+    "title": "《大国竞合》",
+    "country": "美国",
+    "author": "彼得·沃克",
+    "intro": "本书深入探讨中美关系对世界格局的影响，作者彼得·沃克作为美国知名中国事务观察家，从独特视角分析两国异同，把握未来中美关系走向，旨在增进两国人民相互了解，为人类命运共同体未来发展提供有益思考。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/Y94EtJ5rPOkH",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833336155816034_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833336134832220_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1NQIrecMA3YjYhb-4kFMXKw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1HUszL5u5dSz3jw27Ioyn6g?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/688d0a679b81",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/2fc2cb3ace4f",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b5d1f8130",
+    "title": "《大国领导力》",
+    "country": "中国",
+    "author": "阎学通",
+    "intro": "阎学通教授在《大国领导力》中，结合自身丰富的学术背景和实践经验，深入探讨了领导力在当代大国发展中的重要性。书中强调领导者需平衡内外，以“三分做事，七分做人”的原则，实现对外圆内方、管事理人的领导艺术。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/4SONFCIohskC",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833336138973242_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833336151621727_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/13q2Keh51qVgFWlp0bXltaw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1aJYB_RfY7gny8zeq--ft1w?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/fc95b85e5207",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/62da4fe95ebe",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bd0776e70",
+    "title": "《大国运势2050》",
+    "country": "中国",
+    "author": "王鸿刚",
+    "intro": "本书以深入浅出的方式探讨大国运势，作者王鸿刚以其独到的视角，带领读者穿越时空，展望2050年的世界格局。书中不仅分析了当前国际政治经济形势，还预测了未来几十年内各大国的发展趋势，为读者提供了一场全景式的探索之旅。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/xHFHANcAKgAx",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833336155795531_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833336101277762_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833336143208494_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1HPp7Y2uIogQ911jgHAe5_g?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1bnV43rCQYl-u_Snv46vdIQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1tIps4CMEW9BBXNigAC2rNg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/d5e2a6a1f739",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/390dc5c3e536",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/a3ead98d7b21",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bf4929b29",
+    "title": "《大国战略：世界是如何被统治的》",
+    "country": "西班牙",
+    "author": "佩德罗·巴尼奥斯",
+    "intro": "本书深入探讨大国战略及其对世界统治的影响，作者佩德罗·巴尼奥斯从全球视角出发，分析了中国崛起的战略意义，以及美国等大国的全球体系构建。书中不仅涉及军事、政治、经济等多个领域，还探讨了全球治理秩序的演变和权力结构的演进，为读者提供了一个全面理解世界统治格局的视角。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/6dc2cbnDbk9G",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833336097079301_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833336176762893_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1K-MS0tn9fygiGAE1TFxPjA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1iMR59FkoFgxBAo8uINNhVw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/00760ca0d5d5",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/a65be1dda450",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b74e0a128",
+    "title": "《大国政治的悲剧》",
+    "country": "美国",
+    "author": "约翰·米尔斯海默",
+    "intro": "这本书深入探讨了大国政治的困境与冲突，作者约翰·米尔斯海默从现实主义视角出发，分析了大国间的权力竞争与安全困境，揭示了国际政治中的悲剧性循环。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/x7sg9sp1rFen",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833334209658921_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833334171901974_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1v85btsdpXj38mkFPRmGsIA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1R17imQ88dgu6lsSRvaxAxQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/731c382b0bbc",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/d210bd6f3494",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bee69bcb4",
+    "title": "《大国之城：中国城市经济与治理现代化》",
+    "country": "中国",
+    "author": "秦朔",
+    "intro": "本书深入探讨中国城市经济与治理现代化的关系，作者秦朔结合中国城市发展的实际情况，分析城市经济转型与治理创新，探讨如何构建现代化城市治理体系，为城市可持续发展提供理论指导和实践参考。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/AUTWhwG3bmVh",
+    "added": "2026-12-17",
+    "c1": "#2f4a6b",
+    "c2": "#e3d9c6",
+    "style": 2,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833334171889750_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833334176079889_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1__cZ2KKv9JqzqTapdC0dvA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1Dak6EqDr2_rz1RRxbQbHtg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/d34bb3c90b29",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/bd9ed40bd457",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b1ec30bd0",
+    "title": "《大国之基：中国乡村振兴诸问题》",
+    "country": "中国",
+    "author": "贺雪峰",
+    "intro": "本书以贺雪峰教授实地调研为基础，深入探讨中国乡村振兴的诸多问题。作者从乡村治理、乡村建设、土地制度等方面，以全局视角解读乡村振兴战略，强调农村在中国现代化进程中的稳定器与蓄水池作用，以及农民基本保障的重要性。贺雪峰教授作为武汉大学社会学院院长，以其独特的视角和深厚的学术背景，为读者呈现了一部理论与实践相结合的乡村振兴研究著作。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/a7YvcOrVX38X",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833334146736174_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833334180290583_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1NhnvaxhkdBWDUIVtX9VYsw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1iyBTHDS1UO95uk8CE59t7Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/8903e0923bac",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/4b623b5266dc",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b9297eaf8",
+    "title": "《大汉光武》（大全集共4卷）",
+    "country": "中国",
+    "author": "酒徒",
+    "intro": "这部作品以东汉光武帝刘秀为中心，讲述了他在乱世中崛起，最终建立东汉王朝的传奇故事。书中描绘了刘秀从平民到皇帝的艰辛历程，以及他如何凭借智慧和勇气，化解重重危机，最终统一天下。作者酒徒以独特的视角，生动展现了东汉初年的社会风貌和政治斗争，为读者呈现了一幅波澜壮阔的历史画卷。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/nt6uccpsK7fe",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833334201245730_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833334188662855_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833334125707275_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1INdXi14mwh0tGN3jh5HEaQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1EeToe35QSHzmhUJk7BFzmw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1uP2_o53S4c9bPXfTKLJk9Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/ac4dbb250226",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/d84add71bfc3",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/e36cada889a1",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bfe13aab0",
+    "title": "《大河深处》",
+    "country": "中国",
+    "author": "东来",
+    "intro": "这是一部以大河为背景的文学作品，描绘了主人公在波澜壮阔的河流中探寻人生真谛的故事。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/Z3OIrjvwnepA",
+    "added": "2026-12-17",
+    "c1": "#2f4a6b",
+    "c2": "#e3d9c6",
+    "style": 2,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833334108983305_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833334096396358_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/11CUs5N0EJZGzJ1ZuHY9gHw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/16-ZUGGduSgMXu0tXHhizGQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/1c7e03ae3260",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/39b67b42de7b",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b99462490",
+    "title": "《大幻想：自由主义之梦与国际现实》",
+    "country": "美国",
+    "author": "约翰·米尔斯海默",
+    "intro": "本书探讨自由主义理念在国际政治现实中的困境与挑战，作者约翰·米尔斯海默从国际关系理论出发，分析自由主义之梦与实际国际政治之间的矛盾，深入剖析了自由主义在全球化背景下的困境与未来走向。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/l2EQctk6TBoW",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833334125772886_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833334163501129_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1RndpZdJYu9y0lwOf7ioSIA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1GdadGogjM4cxgv5BmrgStA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/6f4edf40adc5",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/cfb3861108c4",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b4ac85ad5",
+    "title": "《大话数据结构》",
+    "country": "中国",
+    "author": "程杰",
+    "intro": "本书以计算机教师教学为场景，深入浅出地讲解数据结构，前四章适合入门读者，后文内容更具挑战性。作者程杰以生动有趣的语言，将复杂的数据结构概念转化为易于理解的故事，适合自学和初级阶段的学习者。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/92pANwte80Fn",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833334142529580_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833334138355811_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1L4Lo31_mglZzzKp-bjFJcA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1hODmhivK3wvASOcJ23ZXqg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/56a77c6be040",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/c810e2522bcb",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b53467e1c",
+    "title": "《代谢增长论：技术小波和文明兴衰》",
+    "country": "中国",
+    "author": "陈平",
+    "intro": "陈平的《代谢增长论：技术小波和文明兴衰》是一部探讨技术发展与文明兴衰关系的著作，由北京大学出版社于2019年出版。书中运用技术小波理论，分析了不同文明阶段的代谢特征，揭示了技术进步与文明兴衰之间的内在联系。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/up06SdOlEHY0",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833323774205990_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833323761627190_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1WAlFx2-0adpebgr6fy70lw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1UAeeY1Lsh9Z27Cti3FDJuA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/bd3370315836",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/95aa5c9adf04",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bebb1da90",
+    "title": "《带着数字和玫瑰旅行》",
+    "country": "中国",
+    "author": "蔡天新",
+    "intro": "蔡天新教授的《带着数字和玫瑰旅行》以独特的视角探讨了数学与艺术的交融，结合其学术背景，以生动的故事和深刻的思考，带领读者在数字与玫瑰之间感受数学之美。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/Mc5cbo2RBSpf",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833323753250913_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833323753234508_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1KO301szrPuDuBki9MSNB4w?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1vspHVzWaavNT3eldyHnSRw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/1b5effe00c02",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/7a980dcad045",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bb8f2c4f4",
+    "title": "《大江大河四部曲》",
+    "country": "中国",
+    "author": "阿耐",
+    "intro": "这是一部以中国改革开放为背景的长篇小说，通过讲述一个普通家庭的变迁，展现了时代巨变下普通人的生活轨迹和奋斗历程。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/J0sdRUz3kRy9",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833334054457399_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1fHC3k9bg7EwwnE56rScRsA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/572a38d17312",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "be4f1540f",
+    "title": "《大健康产业系列新知丛书》（套装全11册）",
+    "country": "中国",
+    "author": "",
+    "intro": "本书系聚焦大健康产业，涵盖全11册，内容丰富，包括行业分析、政策解读、技术进展等，旨在为读者提供全面了解和深入探讨大健康产业的平台。作者结合实际案例，深入浅出地解析了产业现状、发展趋势及未来机遇，适合从事大健康产业的相关人士及对健康产业感兴趣的读者阅读。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/1RDfgjj4mMqR",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833334075437147_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833334121578576_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833334121553979_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1swfo7CJNJktOzlj_9DFJng?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1NKE1gF06v5C9k5BdzgJ-Vw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1a6N-8MyUsDM9_Xf2LQJHhg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/793df3876f33",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/95415c82b63d",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/31589752059a",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bb17fe0a8",
+    "title": "《大加速：1945年以来人类世的环境史》",
+    "country": "美国",
+    "author": "约翰·R·麦克尼尔&彼得·恩格尔克",
+    "intro": "本书深入探讨自1945年以来人类世的环境史，作者约翰·R·麦克尼尔与彼得·恩格尔克从全球视角出发，分析了工业革命以来人类活动对地球环境的影响，揭示了人类与自然之间的复杂关系，以及环境问题对人类社会发展的深远影响。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/TG3AAQ4ldNO8",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833334146719794_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1k2Yw4ololQ9T5APFAKwULA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/92f4be4fa06f",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b72fa41b0",
+    "title": "《大客户销售谈判》",
+    "country": "中国",
+    "author": "陆和平",
+    "intro": "本书深入探讨工业品大客户柔性谈判策略，作者陆和平作为B2B营销实战派专家，结合销售工作中常见问题，如约见客户、拜访客户被拒绝等，提供实用的谈判技巧和方法。书中涵盖获得客户线索、设备销售等关键环节，旨在帮助销售人员提升谈判能力，成功达成大客户交易。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/mrUx8evWQGBp",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833332221493267_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833332221493269_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833332200587361_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1X3occ7Xwyv29knr9kzJ-1A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1E23RNO3J30YTUP5mLNQI2g?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "PDF",
+        "url": "https://pan.baidu.com/s/17pDSf0l2xr1yltC1ZzGjjQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/0a83322ae062",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/2f85ec6fec5c",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/8fe41853fe55",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bd9f97238",
+    "title": "《大流行时期的心理状况》",
+    "country": "西班牙",
+    "author": "胡安·莫伊塞斯·德拉·塞纳",
+    "intro": "这本书探讨了在疫情大流行期间人们的心理状况，作者胡安·莫伊塞斯·德拉·塞纳从心理学角度分析了疫情对个体和社会心理的影响，包括焦虑、恐惧、孤独等情绪，以及人们在逆境中的适应与应对策略。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/DxAwxqpC5IGM",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833332162834451_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833332255088699_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1FenqlfxWrcNt88vFzZar_g?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/145-8sOF3gDFm6k1Wg7LUAw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/3a10ce7fc500",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/d092a32dc79f",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b159eec2b",
+    "title": "《大美中国》（套装全8册）",
+    "country": "中国",
+    "author": "",
+    "intro": "《大美中国》套装全8册，以图文并茂的形式展现了中国丰富的自然风光和人文历史。书中涵盖了中国各地的名胜古迹、自然景观以及民俗风情，通过精美的图片和详实的文字描述，带领读者领略大美中国的独特魅力。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/rLyuUwe6hG8Y",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833332276064293_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833332250919003_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/17KHU675QQLJnDcc8qkzN-g?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1v3-iVXrP5X2fqpFZl1V24w?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/b04fce613d72",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/5bfd486520cb",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b4f96d1fc",
+    "title": "《大明风云录》",
+    "country": "中国",
+    "author": "陈晓华",
+    "intro": "陈晓华所著《大明风云录》描绘了明朝时期的历史画卷，通过讲述一系列重大事件和人物命运，展现了那个时代的风云变幻。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/HSz9CRbxR2In",
+    "added": "2026-12-17",
+    "c1": "#2f5d62",
+    "c2": "#e7ded0",
+    "style": 1,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833332192182331_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833332221554699_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833332179595293_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1RTeyK8puxQIAGR5no0urBA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1RLMen-kSCHXWjPhAuEh9fA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/19So2Be8IFZZ0QhMS0EqH0Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/09abb6887acc",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/8369b6bdf0cd",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/40720accb90b",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bd08cf55f",
+    "title": "《大明风云》（套装共9册）",
+    "country": "中国",
+    "author": "",
+    "intro": "这是一部以明朝历史为背景的系列作品，通过九部作品展现了明朝从建立到衰落的整个历史进程，描绘了众多历史人物和重大事件，展现了明朝社会的风云变幻。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/E1JM4A5qXIE1",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833332208967774_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833332246716487_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833332217344074_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1C6q3SY5M90rrQbjm8C29Vw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1WgkCEzsOqA0R_bD1Dju3NA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1SULgue1oPcBxgbqdTaYJaA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/c0530543abe8",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/b53d2470818b",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/8795d2bc150b",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b868d265f",
+    "title": "《大明王朝的七张面孔：朱元璋+终结篇》（套装共2册）",
+    "country": "中国",
+    "author": "张宏杰",
+    "intro": "套装共两册，张宏杰所著《大明王朝的七张面孔：朱元璋+终结篇》深入剖析了明朝开国皇帝朱元璋的一生，从乞丐到皇帝的权术人生，揭示其上位细节、厚黑手段与政治谋略，同时探讨了明朝从建立到灭亡的历史进程。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/iTjBJ9JxeAtz",
+    "added": "2026-12-17",
+    "c1": "#2f5d62",
+    "c2": "#e7ded0",
+    "style": 1,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833332259282982_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833332133466155_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1CLwqsc1eHAk_swkB0L2FvA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1SNM5-_3NR__IiQK1mXFKKQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/8c72ff5bbbc0",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/f085a3e7d562",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b21119ec4",
+    "title": "《大脑认知系列》（共9册）",
+    "country": "中国",
+    "author": "",
+    "intro": "这是一套关于大脑认知的系列书籍，共九册，涵盖神经科学、心理学和认知科学等多个领域，旨在深入浅出地介绍大脑的结构、功能以及认知过程，适合对大脑奥秘感兴趣的读者阅读。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/sIyeA5aAHy7r",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833332192174174_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833332213170183_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833332141862995_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833332204761116_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "TXT",
+        "url": "https://www.guangyapan.com/s/1979833332229881878_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1CngqvRXPNFs_OZ5NhD5vSg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1pSZsSzr5_JwUMkhRmhsx6A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1wcWJCaYpkTMe7jmQjbZSQw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "PDF",
+        "url": "https://pan.baidu.com/s/1Xbb7V1S-7wU3kkJ9upLifg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "TXT",
+        "url": "https://pan.baidu.com/s/1NRM9hDY89b1Pf_tNuuei8g?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/c7a1f5b01f6c",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/6c63236ce800",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/74cf94344011",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/9c7e43934026",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "TXT",
+        "url": "https://pan.quark.cn/s/c75eaf03a4e7",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b6fc04b75",
+    "title": "《大脑幸福密码》",
+    "country": "美国",
+    "author": "里克·汉森",
+    "intro": "这本书深入探讨了大脑如何影响我们的幸福感，作者里克·汉森结合神经科学原理和生活实践，揭示了提升幸福感的密码。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/1hr8AlFe6Tvp",
+    "added": "2026-12-17",
+    "c1": "#4b4266",
+    "c2": "#e6ded0",
+    "style": 3,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833330216669215_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833330162139200_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1VI6OFRx9E-DR5hrRA3Aoeg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1I6ch2zVHemyMq0SorA-eWw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/634746c0aeca",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/872445fb0a7b",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b72d50e58",
+    "title": "《丹尼尔·丹尼特讲心智》",
+    "country": "美国",
+    "author": "丹尼尔·丹尼特",
+    "intro": "这本书深入探讨心智的本质，作者丹尼尔·丹尼特以独特的视角分析人类认知过程，揭示心智与大脑之间的关系，为读者提供对心智科学的新理解。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/RUrrrw8UrvP8",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833323774230613_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833322872434777_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1d-Kr3ndhBGFfgZn66P_LVw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1jOjRJX7tsy23eUoAaDBtcQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/dc677570b617",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/f603c2e94214",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "be0eaa298",
+    "title": "《丹·布朗作品系列新版》（套装共7册）",
+    "country": "美国",
+    "author": "丹·布朗",
+    "intro": "《丹·布朗作品系列新版》套装共7册，是美国作家丹·布朗的经典悬疑小说集合。作品以丰富的历史背景、错综复杂的情节和令人着迷的谜题著称，主角通常身处危险境地，揭开隐藏在历史深处的秘密，挑战权威与信仰，展现独特的视角和深刻的思考。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/UlzEo9Pfw0oz",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833323749060661_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833323748999236_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/13QKq5GithDLxDrQPwSE6IA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1hd1mANtOWDEgIACT680JIA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/d847a29145da",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/5f892633ce30",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b83e9df19",
+    "title": "《大棋局中的国共关系》",
+    "country": "中国",
+    "author": "吕迅",
+    "intro": "本书深入探讨了中国近代史上的国共关系，以吕迅的独特视角，分析了国共两党在政治、军事、经济和文化等方面的互动与冲突，展现了这一时期中国社会的复杂格局。通过对历史事件的梳理和解读，揭示了国共关系对中国历史进程的影响，为读者提供了全面了解这一历史时期的窗口。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/RJQPa9OyTeGR",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833330258604129_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833330183106585_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1gmdFTl_D-jXXJtjDjZTa7Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/c9c1e1b44241",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/73633defb65c",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b13b9039c",
+    "title": "《大秦风云》",
+    "country": "中国",
+    "author": "历史不是僵尸",
+    "intro": "《大秦风云》以秦朝兴衰为背景，描绘了秦始皇统一六国的雄伟壮阔，以及秦末乱世中英雄豪杰的悲欢离合。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/7fiBHFXVcPJE",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833330183106583_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/18FAsy1ElrWuVtwbyH66xHA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/454b8d52021a",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b8c934da8",
+    "title": "《大人的日本史》",
+    "country": "中国",
+    "author": "涂丰恩",
+    "intro": "本书以通俗易懂的方式讲述日本历史，从古代神话到近现代变迁，以独特的视角解读日本社会的演变。作者涂丰恩以其深厚的史学功底，带领读者穿越时空，领略日本历史的魅力。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/bynNCJSklEyX",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833330153746466_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833330178924612_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1KQ1JuxxPQTayuP_hZvdQPA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1K7qLgHZnLHavGDTf8cicsA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/fd87353044e3",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/e12af75e6d1f",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bbe45de94",
+    "title": "《大山诚一郎推理集》（共5册）",
+    "country": "日本",
+    "author": "大山诚一郎",
+    "intro": "大山诚一郎推理集共五册，集结了日本著名推理作家大山诚一郎的经典作品，涵盖悬疑、惊悚、犯罪等多种类型，以独特的视角和精妙的布局，为读者呈现了一个个扣人心弦的故事。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/iz5aV4qYkW0A",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833330204033097_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833330141179974_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1fTOah_riV5mQDgzzkWV-FQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1Xi5OjKFuOQBotgHvS05VAw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/5a81ffecdb49",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/67aee8042c43",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b95ad85a4",
+    "title": "《大师的童谣》",
+    "country": "中国",
+    "author": "",
+    "intro": "这本书收录了多位大师的经典童谣，以儿童视角展现生活百态，蕴含深刻哲理，适合亲子共读，培养孩子审美情趣和道德观念。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/r6sdUEooh2Ak",
+    "added": "2026-12-17",
+    "c1": "#7a5a2e",
+    "c2": "#efe2c4",
+    "style": 2,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833330216677411_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833330174738521_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1OWW4qJpEmmIIlhZp4KY2kQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1g7HHBwRpZocLezo7gmyVCg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/02b4b2f91d33",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/7aa786671708",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b206707ab",
+    "title": "《大师讲透王阳明》（共12册）",
+    "country": "中国",
+    "author": "",
+    "intro": "本书深入浅出地解读了王阳明的心学思想，涵盖其生平、哲学、教育、军事等多方面内容，旨在帮助读者全面理解这位明代大儒的思想精髓。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/Dmw1iTXU894X",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833330216656946_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833330174730330_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1leu69iVdGVF5u-jF8HHiXw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1cGSREePmRZ0RcZwccjYTlg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/8df6d5f97915",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/57ad4406f2e0",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b13e6193c",
+    "title": "《大师思想集萃》（套装共10册）",
+    "country": "中国",
+    "author": "",
+    "intro": "本书集结了阿德勒、荣格、罗素等十位大师的思想精华，涵盖心理学、哲学、伦理学等多个领域，深入探讨人的本质、人生真谛和生活现实，为读者提供丰富的思想启迪和健康的人生思维方式。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/3pm9BehsRNfR",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833330157949012_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833330199896085_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833330170540114_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1Z4OumoCNoBCTZ5fIU2qM9A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1sAKRIMNkyriq1PcSqocsuQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1NrKX3odYYh_bDjjmPEqp6Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/6a8c60da75af",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/90af2ce8de2f",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/c3f9e79d1483",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bd891fd2b",
+    "title": "《大师写给你的科学通识课》（共6册）",
+    "country": "中国",
+    "author": "",
+    "intro": "这是一套面向大众的科普读物，旨在普及科学知识，涵盖自然科学、社会科学等多个领域，以通俗易懂的语言解读复杂科学现象，适合对科学感兴趣的读者阅读。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/mwd72RfbzT3U",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833330132779023_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833330149568531_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1qHPdbaX4Ap9h3XbhE0gBdw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1h7WSAGWG8GMWjA41p9ZDIA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/a5316f7cb7ac",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/17cd43abbd3b",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bf5b7f9f0",
+    "title": "《大数据经济》",
+    "country": "中国",
+    "author": "谢文",
+    "intro": "谢文所著《大数据经济》深入探讨大数据在社会经济中的作用及其本质，作者凭借丰富的互联网行业经验，以大数据首入中国国家战略规划为背景，分析大数据时代的机遇与挑战，旨在帮助读者看穿各种花哨概念的迷雾，直达现实的核",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/4ckqim88JY7v",
+    "added": "2026-12-17",
+    "c1": "#7a5a2e",
+    "c2": "#efe2c4",
+    "style": 2,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833328031383605_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833327968518226_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1arZVhNmxJ2MUY7oIjI1adA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1B-pqOD0v2IgIMdft10bF1A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/d4939710d69b",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/5be6b913882b",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b2b41716c",
+    "title": "《大数据时代：生活，工作与思维的大变革》",
+    "country": "英国",
+    "author": "维克托·迈尔·舍恩伯格&肯尼思·库克耶",
+    "intro": "这本书深入探讨了大数据对生活、工作和思维方式带来的变革。作者维克托·迈尔·舍恩伯格和肯尼思·库克耶揭示了大数据时代的机遇与挑战，阐述了数据如何改变我们的决策过程，以及如何应对数据爆炸带来的伦理问题。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/97tlGlxAGk1c",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833327997874184_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833328006258724_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1UrSZMXjhvCaGBnOhxYQMbQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1cOn56I6Hho0FWg8qhP-JBw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/28d0091aea66",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/e786f8892d62",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b4affdbfc",
+    "title": "《大叔：我们终于可以聊聊走过的路》",
+    "country": "中国",
+    "author": "马家辉",
+    "intro": "这本书是马家辉的散文集，以个人视角探讨人生经历与感悟。作者以细腻的笔触，讲述生活中的点滴，展现对亲情、友情、爱情的深刻理解。书中收录了多篇关于成长、亲情、人生哲理的文章，语言朴实而富有哲理，引人深思。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/7t31qcvpVXfH",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833330120196188_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833330208272425_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833328018845708_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1MXgPLvUr6omW9T0CDRb--A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1yuYIQvA2DXnVU7SzWJZFkw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "PDF",
+        "url": "https://pan.baidu.com/s/1Mbd_4JqOuzBU6YOXTc-GbA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/a65dc8930e9a",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/0fce578010b7",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/305385bbaa73",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bfbb15c34",
+    "title": "《大宋帝国三百年》（共5册）",
+    "country": "中国",
+    "author": "金纲",
+    "intro": "金纲所著《大宋帝国三百年》系列图书，以唐末农民起义至崖山海战的三百余年历史为背景，以正史为依据，讲述了这一时期的历史故事。作者以独特的视角，描绘了文明沦丧、道义尽失的动乱时代，展现了大宋立国前三十年的篡逆成灾与鲜血洗礼。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/PdGbsXKP5558",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833328002084948_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833328060801095_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833328035643478_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1p9Hnw-7yc1i57mCG4dJB5A?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1hsTr2WJfvViL9VqRWqNQUg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1kVfi-y_ZjGwG5tgurTZDmA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/d941081bea41",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/6c7697b4ba09",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/3e39c45c0fce",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bd4109b85",
+    "title": "《大宋文官》",
+    "country": "中国",
+    "author": "郭瑞祥",
+    "intro": "《大宋文官》以宋朝文官制度为背景，讲述了主人公在官场中的奋斗与成长。书中描绘了文官们在政治斗争中的智慧与谋略，以及他们在面对国家兴衰时的忠诚与担当。作者郭瑞祥以其独特的视角，展现了宋朝文官群体的风貌，为读者呈现了一幅生动的历史画卷。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/xReIGeT8TUej",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833328014647376_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833328010465364_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1yMMQ_KBvE0XEnt9pCP7R6Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1D6xc5LvxBZ6pVPwXwzEPlA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/b3c313eef3db",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/385d1378d22a",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bca5679d8",
+    "title": "《大宋之变，1063—1086》",
+    "country": "中国",
+    "author": "赵冬梅",
+    "intro": "本书以1063至1086年间的北宋政治为背景，深入剖析了司马光等政治人物的困境与抉择，揭示了宋朝兴衰的真相，展现了北宋政治风云的变幻莫测。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/mOLiG5tdujoL",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833327939162134_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833327989497922_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1aDf_xtCq8RVehhemjYA2hA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/18oHUwoI0bjwSwO_KTKfvaA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/fd8b410916fc",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/8c62b74e841a",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b22046c98",
+    "title": "《大唐狄公案》（全6册）",
+    "country": "荷兰",
+    "author": "高罗佩",
+    "intro": "荷兰汉学家高罗佩历时十八年创作的侦探小说系列，以唐代宰相狄仁杰为主角，包含24个独立案件，展现唐代司法制度与社会生活图景。融合中国公案小说与西方推理技法，狄仁杰形象文武双全，兼具司法理性与人文关怀。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/PRiUSaASywhA",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833327951741024_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833328010469394_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833327989497920_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/12ohsuiDVAy6jWmjkLotzSg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1sUYH5lIx3sfseibSKq21tQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1Z19btBDcIuzKFMppXQOopw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/dfa109ceb2fb",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/1a0be091cf37",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/d9d8c6db41a1",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bde11a940",
+    "title": "《大唐二十一帝》",
+    "country": "中国",
+    "author": "吴鹏",
+    "intro": "本书以唐朝（618年-907年）为背景，讲述了包括武周在内的21位皇帝的生平事迹，展现了唐朝从强盛到衰败的历史进程。作者吴鹏以独特的视角，深入剖析了唐朝兴衰的原因，为读者呈现了一个真实而生动的大唐帝国。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/5oSHWKDJ641E",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833328022995000_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833327934967901_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1XQae4ROT7w57x4xgQbhTMw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/10XHlf7ZkBEBN7trr8Y2juA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/af7897dba5c7",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/72d1ae2eb494",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b8c7c30c7",
+    "title": "《大唐悬疑录：最后的狄仁杰》（共五册）",
+    "country": "中国",
+    "author": "唐隐",
+    "intro": "本书以唐朝为背景，讲述了名相狄仁杰晚年所面临的悬疑案件。狄仁杰凭借其智慧与勇气，一一破解重重谜团，揭示了隐藏在案件背后的权力斗争与人性的挣扎。故事情节跌宕起伏，展现了狄仁杰的传奇一生。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/XL5ozSora2wP",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833327972708447_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833327922384900_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1p2D43NQqTqifLmBGJZJUmA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1vYwgTeamM7x2mr_Mvs_fOA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/bea15146b68d",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/6d4bbe008d7e",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bdb218d2d",
+    "title": "《大卫的灯》",
+    "country": "英国",
+    "author": "帕特里夏·圣约翰",
+    "intro": "这是一部英国作家帕特里夏·圣约翰创作的作品，以大卫为主角，讲述了他在一个充满挑战与机遇的时代中的成长与奋斗。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/ohxvVkkv773f",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833327943303228_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833326194327624_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1dGWHRKpdD6E883E66oXjxQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1xhKfv577rRduzEE-IsKJwg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/bd5e33c9f32d",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/4c439ef1e657",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b7c68aef4",
+    "title": "《大瘟疫与人类之战》",
+    "country": "意大利",
+    "author": "芭芭拉·加拉沃蒂",
+    "intro": "这本书以大瘟疫为背景，讲述了人类与病毒之间的斗争。作者芭芭拉·加拉沃蒂通过独特的视角，揭示了瘟疫对人类社会的影响，以及人们在面对灾难时的勇气与智慧。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/TGPEmQlYnuwX",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833326253056013_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833326202708067_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833326211121191_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/15l79bwMi4t6goU6N5IWCrQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1Qu31jUnFkne9jVlYR83Y1w?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "PDF",
+        "url": "https://pan.baidu.com/s/1L-f9Ba8Qz8yTyTqXQ0fGWA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/27879c00cdcf",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/ff6690e0598d",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/10c529923773",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b245296d8",
+    "title": "《大象的主人》",
+    "country": "法国",
+    "author": "勒内·吉约",
+    "intro": "《大象的主人》是法国作家勒内·吉约所著，讲述小男孩让·吕克在非洲原始森林与丛林王者弗法纳结为朋友的故事。他们在非洲这片神秘大陆上共同面对生存挑战，展现了成长与友谊的深刻主题。作品曾获安徒生奖，并改编成电影，深受读者喜爱。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/7z7LzD0dRIqb",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833326240460844_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "PDF",
+        "url": "https://pan.baidu.com/s/1uXBvFsNwimQiUS2F96PdnQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/4b451910cd48",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b66faa37c",
+    "title": "《大象席地而坐》",
+    "country": "中国",
+    "author": "胡迁",
+    "intro": "这是一部关于孤独与寻找自我的小说，主人公在现实与梦境中穿梭，经历了一系列荒诞的事件，探索着人性的复杂与生活的无常。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/5WTxocuQoFzk",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833326219489346_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833326202667078_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/17Ro1t4mRBgTK-0G0iX5s4w?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1mdwkaGGwltsRwnvjkXEvFA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/dd375e8f4ed3",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/37840edf48e6",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b2888ed94",
+    "title": "《大西庇阿：胜过拿破仑》",
+    "country": "英国",
+    "author": "李德·哈特",
+    "intro": "李德·哈特所著《大西庇阿：胜过拿破仑》深入剖析了古罗马将领西庇阿的军事才能与战略智慧，将其与拿破仑进行对比，探讨两位军事巨匠的异同，为读者呈现一场跨越时空的军事思想碰撞。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/jZIKUX26FlRR",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833326236278814_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833326240460842_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/11E2RWGlVmIIgVb8eDoq2Zg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1lj_RulJ8EGB6_Qpup9OROw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/87d25aacc5a9",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/79e380001621",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b7373f4c0",
+    "title": "《大英经典博物学》（套装5册）",
+    "country": "中国",
+    "author": "",
+    "intro": "这套书以博物学为主题，涵盖动植物、矿物、地理等多个领域，通过详实的图文介绍，带领读者领略自然界的奥秘。内容丰富，图文并茂，适合对自然科学感兴趣的读者阅读。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/AGiAzB99Ltt8",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833326160777275_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833326190145635_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1iWcgiPjkY7FnAwACI6148w?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1eY3hyDSOKCpM6BRORsIHlg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/b63ee6b236b2",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/2327efd6dacc",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b86465130",
+    "title": "《大英图书馆·侦探小说黄金时代经典作品集》（第一辑·套装共8册）",
+    "country": "中国",
+    "author": "",
+    "intro": "大英图书馆精选侦探小说黄金时代经典作品集，集结八部经典之作，呈现推理文学巅峰之作。作品涵盖悬疑、惊悚、犯罪等元素，以独特视角剖析人性，引人入胜。适合侦探小说爱好者及文学爱好者阅读。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/fAKtFu6L6vtx",
+    "added": "2026-12-17",
+    "c1": "#6b3550",
+    "c2": "#f0dcd0",
+    "style": 3,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833326227898425_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833326219444253_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1Kupni83ZGchEBloo6-tFoA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1Zcc-pR329xQJHd8sm1cEwQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/1f60d1672312",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/04e8d9bdddc5",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "ba3c9503c",
+    "title": "《大鱼读品·韩国文学》（套装共3册）",
+    "country": "中国",
+    "author": "",
+    "intro": "《大鱼读品·韩国文学》套装收录了韩国文学的经典之作，涵盖不同时期、风格和主题，为读者呈现韩国文学的丰富面貌。通过阅读这些作品，读者可以深入了解韩国社会的变迁、文化特色以及人性的复杂。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/7qjTYk3gyTGw",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833326114648117_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833326118834244_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833326131408907_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1-Z-e4tjg9BqJcRUJ_o5fdQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1SobjTSDH04Vw-ifnVoI_QQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1rc4ILPaCNg1nJLozu2QMlg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/a67250418bc7",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/dab2a761804b",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/88453e53f175",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bfd1210b0",
+    "title": "《打造真正的新产品》",
+    "country": "瑞士",
+    "author": "丹尼斯·J.哈普特利",
+    "intro": "本书深入探讨如何成功打造真正的新产品，作者丹尼斯·J.哈普特利结合实际案例，从市场调研、产品设计到营销推广，全面解析新产品开发的各个环节，为读者提供了一套实用的新产品开发方法论。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/hL5nvbsNdGSV",
+    "added": "2026-12-17",
+    "c1": "#2f4a6b",
+    "c2": "#e3d9c6",
+    "style": 2,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833338223583331_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833338236190735_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833338223583333_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1abFR_x_j5FkqWvoxSscIqw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1-lF7IElXWGDLM4Iq8vb-Aw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "PDF",
+        "url": "https://pan.baidu.com/s/1yJEFwjLb4RZhr8SE3jlNLg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/795434937aa1",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/ccc7e09d25e1",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/20855e041b3a",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bcf75393c",
+    "title": "《大战：1914-1918年的世界》（全2册）",
+    "country": "德国",
+    "author": "赫尔弗里德·明克勒",
+    "intro": "这本书讲述了1914年至1918年间的第一次世界大战，从德国视角出发，深入剖析了这场全球性冲突的起因、经过和影响。作者赫尔弗里德·明克勒以详实的史料和独特的视角，揭示了战争背后的政治、经济和社会因素，为读者呈现了一幅波澜壮阔的历史画卷。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/ULUmVKCdzeS4",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833326127231007_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833326185955409_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1gDpjayD3xEXP83Uz7WGikA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1EKth9f_1BJLJVYnub4JLtA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/5a6cbf6b4e05",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/55d006ebc6e1",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b6d2ab110",
+    "title": "《大侦探经济学》",
+    "country": "中国",
+    "author": "李井奎",
+    "intro": "这本书以经济学诺奖得主李井奎的视角，深入浅出地解析了经济学中的因果推断革命，揭示了经济学家如何通过分析数据来揭示事物之间的因果关系。书中不仅探讨了经济学理论，还结合实际案例，如骗子的经济学修养，生动地展示了经济学在现实生活中的应用。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/Vv7VejMRpeM7",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833326177542210_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833325389029455_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1cki6SfTuNcsdhCOgHb87lw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "PDF",
+        "url": "https://pan.baidu.com/s/18qVgAKkkE295fd_q4IFKZg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/c7fe0878f699",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/d06121af768d",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bd1648d74",
+    "title": "《大仲马作品集》（共八册）",
+    "country": "法国",
+    "author": "大仲马",
+    "intro": "大仲马作品集共八册，收录了法国著名作家大仲马的多部经典作品。其中，《三个火枪手》以浪漫主义文学风格描绘了侠盗史诗，展现了主人公的英勇事迹；《基督山伯爵》则是一部浪漫主义历史小说，讲述了主人公复仇的故事。这部作品集适合喜爱法国文学和浪漫主义作品的读者阅读。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/tG9R95scHsO7",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833323786792984_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833323807760385_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833323816165383_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1WoQzRmhzD_L2vSlaL7qS0Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1X7AyzDFsMJETI9iElkxFwQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/15mnAzV6-QETvtAq8Pd10OQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/82b1de022956",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/b57f6e01c32e",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/c4f2d62636ca",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b6d8f9f40",
+    "title": "《大众儒学经典》（套装共11册）",
+    "country": "中国",
+    "author": "",
+    "intro": "本书套装共11册，涵盖儒家经典著作，包括《论语》、《孟子》、《大学》、《中庸》等，旨在普及儒学知识，助力儒学跨文明对话。内容涉及儒家思想的核心概念、伦理道德、政治哲学等方面，适合广大读者了解和研读儒家文化。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/d1l0v6bAGrOo",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833323778424839_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833323723886631_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833323723886633_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1vWGOjwTABtWmJgG83Y9JJQ?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1qIEVgoMDQWfLn_Pg3o4GQw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1hF5TJ1AyAwdqbVdqBAPf5g?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/c74af199b67f",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/357a48146158",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/eb1fcae348bb",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bfc422444",
+    "title": "《大转向：世界如何步入现代》",
+    "country": "美国",
+    "author": "斯蒂芬·格林布拉特",
+    "intro": "斯蒂芬·格林布拉特的《大转向：世界如何步入现代》深入探讨了世界步入现代的历史转折点，从经济、政治、文化等多个角度分析了这一历史进程，揭示了现代社会形成的关键因素。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/pjh1yDL1Rxqc",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833323757441044_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833323790942264_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1C44oekmBPV2E6B54-rGypA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1aQB3AfUXa5fUoQrl_e9DXw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/881700879ebd",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/ede96191413c",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b71efd85c",
+    "title": "《大自然的社交网络》",
+    "country": "德国",
+    "author": "彼得·渥雷本",
+    "intro": "这本书深入探讨了自然界的社交网络，作者彼得·渥雷本从生态学的角度出发，揭示了动植物之间错综复杂的互动关系，以及这些关系如何影响生态系统的稳定与演变。书中不仅介绍了众多生物间的交流方式，还探讨了人类活动对自然社交网络的影响，为读者呈现了一个充满生命力的自然世界。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/6uWpoummqI2O",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833323770036235_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833323761643595_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833323803582478_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "PDF",
+        "url": "https://www.guangyapan.com/s/1979833323770028118_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1rdWI5IEFRYZXWAL5MJxK3g?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1YAtqOSOGt04vMQJQgSrUUg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1gwLKK9Ag-5j3e4ZU6RidzA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "PDF",
+        "url": "https://pan.baidu.com/s/1UBjdp7juHvyKUpKZ5HoClg?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/065defe1dec5",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/67471ecb6d35",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/4b931d67ed7f",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "PDF",
+        "url": "https://pan.quark.cn/s/65d316294035",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "bc12be218",
+    "title": "《达·芬奇笔记》",
+    "country": "意大利",
+    "author": "列奥纳多·达·芬奇",
+    "intro": "达·芬奇笔记是意大利艺术家、发明家列奥纳多·达·芬奇的手稿汇编，由美国学者H·安娜·苏编译。书中收录了达·芬奇在绘画、人体解剖、植物、地理、建筑、物理、天文、哲学等领域的笔记和草图，展现了其跨领域的才华和独特的视角。这些手稿以大开本精装形式呈现，最大限度还原了原稿风貌，为读者呈现了达·芬奇一生的创作历程和思想精髓。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/J76qMQckGGDW",
+    "added": "2026-12-17",
+    "c1": "#35543c",
+    "c2": "#eadfc8",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833338244575328_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833338185842787_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833338223603775_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1EXpeoxwAEpNktxlvoaI5sw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1y1kLFElsNxZc2TafdSBl3w?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1uyee5nTPD8ODYuNUklM4dA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/21b68f6c88fe",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/1cea0ebefddf",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/188fc0b21f03",
+        "code": "",
+        "demo": false
+      }
+    ]
+  },
+  {
+    "id": "b64f82b9c",
+    "title": "《达·芬奇传》",
+    "country": "英国",
+    "author": "查尔斯•尼科尔",
+    "intro": "查尔斯·尼科尔所著《达·芬奇传》深入剖析了文艺复兴时期巨匠达·芬奇的艺术与人生，揭示了他多才多艺的内心世界。书中不仅展现了达·芬奇在绘画、雕塑、建筑、科学等领域的卓越成就，还描绘了他复杂的人际关系和思想斗争，为读者呈现了一个立体、真实的达·芬奇形象。",
+    "tags": [],
+    "cover": "https://img.remit.ee/i/K13qqVSbsHWS",
+    "added": "2026-12-17",
+    "c1": "#8c3b3b",
+    "c2": "#f0d9b5",
+    "style": 0,
+    "links": [
+      {
+        "pan": "光鸭网盘",
+        "format": "AZW3",
+        "url": "https://www.guangyapan.com/s/1979833338219413544_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "EPUB",
+        "url": "https://www.guangyapan.com/s/1979833338215206988_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "光鸭网盘",
+        "format": "MOBI",
+        "url": "https://www.guangyapan.com/s/1979833338223595586_at_zuX1U3GQZ_W5r",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "AZW3",
+        "url": "https://pan.baidu.com/s/1bMvHwZ9zksHtA5pZQi2iEw?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "EPUB",
+        "url": "https://pan.baidu.com/s/1_WBVogw1OIIznE0F9QvX_Q?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "百度网盘",
+        "format": "MOBI",
+        "url": "https://pan.baidu.com/s/1Rb49NS8inAbYCe_hatj6uA?pwd=mx9s",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "AZW3",
+        "url": "https://pan.quark.cn/s/ce709a7802f5",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "EPUB",
+        "url": "https://pan.quark.cn/s/d8ae2964fe7e",
+        "code": "",
+        "demo": false
+      },
+      {
+        "pan": "夸克网盘",
+        "format": "MOBI",
+        "url": "https://pan.quark.cn/s/f5d19b7456bd",
         "code": "",
         "demo": false
       }
